@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="shim.js"></script>
+  <title>元素图文 · 南山</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="poem.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" title="Ctrl+点击：打开词牌断行分阕标注页">元素图文 · 南山</div>
+    <div class="search" id="search">
+      <input id="q" type="search" placeholder="搜标题、作者、词牌、集子或句子" autocomplete="off" spellcheck="false">
+      <span class="qcount" id="qcount" hidden></span>
+      <button class="qclear" id="qclear" title="清空" hidden>
+        <svg viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="qpanel" id="qpanel" hidden></div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" data-act="note" hidden>赏析</button>
+      <button class="btn icon" data-act="prev" title="上一首">
+        <svg viewBox="0 0 24 24"><path d="m10.5 3-8.5 9 8.5 9"/><path d="M21 12H3"/></svg>
+      </button>
+      <button class="btn" data-act="another">换一首</button>
+      <button class="btn icon" data-act="fav" title="收藏" data-on="false">
+        <svg viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
+      </button>
+      <button class="btn icon" data-act="copy" title="复制全文">
+        <svg viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      </button>
+      <button class="btn icon" data-act="shot" title="截图">
+        <svg viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+      </button>
+      <button class="btn icon" data-act="print" title="交给「时见」排版并打印">
+        <svg viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      </button>
+      <button class="btn icon" data-act="yaji" title="摘录到「雅集」">
+        <svg viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>
+      </button>
+      <button class="btn icon" data-act="history" title="历史">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </button>
+      <button class="btn icon" data-act="settings" title="设置">
+        <svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+      <button class="btn icon" data-act="ai" title="AI 释义：关闭" data-on="false">
+        <svg class="ic-fill" viewBox="0 0 1024 1024"><path d="M215.096889 252.757333c-56.888889 57.799111-88.120889 127.488-93.297778 209.123556a810.780444 810.780444 0 0 0 0 102.229333c3.242667 50.403556 23.779556 104.106667 61.667556 160.938667a32.199111 32.199111 0 0 1 1.365333 2.218667c22.186667 40.220444 17.635556 89.884444-13.539556 149.048888l-0.227555 0.398223c-3.356444 6.428444-6.144 11.832889-8.248889 16.213333l10.752 0.341333c37.603556 0.910222 69.745778-8.533333 96.426667-28.103111 20.252444-15.075556 35.043556-23.153778 44.259555-24.291555 9.102222-1.137778 26.851556 3.754667 53.134222 14.563555l0.625778 0.227556c16.327111 6.769778 33.905778 10.808889 52.679111 12.003555 59.733333 3.982222 119.296 3.982222 178.801778 0 80.270222-5.290667 148.821333-36.807111 205.710222-94.492444 56.888889-57.799111 88.120889-127.544889 93.297778-209.123556 2.275556-34.702222 2.275556-69.575111 0-104.277333a31.630222 31.630222 0 0 1 63.146667-1.991111c2.332444 36.807111 2.332444 73.557333 0 110.307555-6.257778 97.336889-43.406222 180.451556-111.445334 249.514667-68.096 69.063111-150.300444 106.837333-246.442666 113.208889a1421.767111 1421.767111 0 0 1-187.164445 0 228.693333 228.693333 0 0 1-72.590222-16.611556l-0.568889-0.227555c-7.054222-2.901333-14.222222-5.802667-21.333333-8.533333-3.128889 2.161778-7.964444 5.688889-14.620445 10.638222-38.229333 28.216889-83.456 41.699556-135.452444 40.391111-38.343111-0.853333-62.350222-9.784889-72.248889-26.680889-9.841778-16.839111-4.721778-44.373333 15.36-82.488889l0.227556-0.455111c20.252444-38.456889 25.144889-67.811556 14.620444-87.950222-43.576889-65.820444-67.356444-129.422222-71.338667-190.805334-2.332444-36.750222-2.332444-73.557333 0-110.250666 6.257778-97.393778 43.406222-180.508444 111.445334-249.514667 68.096-69.063111 150.300444-106.837333 246.442666-113.208889a1421.368889 1421.368889 0 0 1 187.164445 0 31.630222 31.630222 0 0 1-4.096 63.146667 1358.222222 1358.222222 0 0 0-178.915556 0c-80.213333 5.290667-148.707556 36.750222-205.539555 94.435555z m410.965333 145.066667a31.630222 31.630222 0 1 1 63.260445 0v252.984889a31.630222 31.630222 0 1 1-63.260445 0V397.767111z m-254.748444 200.305778l-20.878222 62.691555a31.687111 31.687111 0 0 1-60.074667-19.968L368.071111 407.722667c3.982222-12.117333 11.776-22.698667 22.186667-30.037334 10.296889-7.566222 22.755556-11.605333 35.555555-11.548444 12.8-0.056889 25.258667 3.982222 35.555556 11.548444 10.638222 7.566222 18.033778 17.692444 22.186667 30.151111l77.710222 233.016889a31.630222 31.630222 0 0 1-60.017778 19.968l-20.878222-62.691555H371.313778z m87.950222-63.260445l-33.450667-100.408889-33.450666 100.352h66.901333v0.056889z"/><path d="M724.707556 175.502222c22.186667-5.404444 41.472-16.213333 57.685333-32.426666a120.035556 120.035556 0 0 0 32.426667-57.742223 22.926222 22.926222 0 0 1 44.544 0c5.461333 22.300444 16.213333 41.528889 32.426666 57.799111 16.213333 16.156444 35.441778 26.965333 57.685334 32.369778a22.983111 22.983111 0 0 1 0 44.600889 120.035556 120.035556 0 0 0-57.685334 32.426667 120.035556 120.035556 0 0 0-32.426666 57.742222 22.926222 22.926222 0 0 1-44.544 0 120.035556 120.035556 0 0 0-32.426667-57.799111 120.035556 120.035556 0 0 0-57.685333-32.426667 22.983111 22.983111 0 0 1 0-44.544z"/></svg>
+      </button>
+      <button class="btn icon" data-act="sim" title="找相似：按共用的名物比对本首与全库">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></svg>
+      </button>
+      <span class="btn icon typeset" id="typeset-flag" data-on="false" title="自动排版：本首未应用" role="status" aria-live="polite">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 16-3 3 3 3"/><path d="M3 12h14.5a1 1 0 0 1 0 7H13"/><path d="M3 19h6"/><path d="M3 5h18"/></svg>
+      </span>
+      <button class="btn icon" data-act="wide" title="纸张加大" data-on="false">
+        <svg class="ic-wide" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+        <svg class="ic-max" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+        <svg class="ic-shrink" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3"/><path d="M21 8h-3a2 2 0 0 1-2-2V3"/><path d="M3 16h3a2 2 0 0 1 2 2v3"/><path d="M16 21v-3a2 2 0 0 1 2-2h3"/></svg>
+      </button>
+      <button class="btn icon" data-act="fit" title="固定列宽，宽度贴合" data-on="false">
+        <svg viewBox="0 0 24 24"><path d="M10 15v-3"/><path d="M14 15v-3"/><path d="M18 15v-3"/><path d="M6 15v-3"/><path d="M2 8V4"/><path d="M22 6H2"/><path d="M22 8V4"/><rect x="2" y="12" width="20" height="8" rx="2"/></svg>
+      </button>
+      <button class="btn icon" data-act="layout" title="版式">
+        <svg viewBox="0 0 24 24"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
+      </button>
+      <button class="btn icon" data-act="more" title="更多" aria-haspopup="true" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18.5" cy="12" r="1.7"/></svg>
+      </button>
+    </div>
+
+    <div class="more-menu" id="more-menu" hidden></div>
+
+    <div class="layout-panel" id="layout-panel" hidden>
+      <div class="lp-head">版式</div>
+      <label class="lp-row">
+        <span>标题字号</span>
+        <input id="lp-fs-title" type="number" min="10" max="72" step="1" placeholder="默认">
+      </label>
+      <label class="lp-row">
+        <span>正文字号</span>
+        <input id="lp-fs-body" type="number" min="10" max="56" step="1" placeholder="默认">
+      </label>
+      <label class="lp-row">
+        <span>行高</span>
+        <input id="lp-lh" type="number" min="1.2" max="3" step="0.1" placeholder="默认">
+      </label>
+      <div class="lp-row">
+        <span>水平对齐</span>
+        <select id="lp-align">
+          <option value="">默认</option>
+          <option value="left">靠左</option>
+          <option value="center">居中</option>
+          <option value="right">靠右</option>
+        </select>
+      </div>
+      <div class="lp-row">
+        <span>垂直对齐</span>
+        <select id="lp-valign">
+          <option value="">默认</option>
+          <option value="start">靠上</option>
+          <option value="center">居中</option>
+        </select>
+      </div>
+      <label class="lp-row">
+        <span>正文字体</span>
+        <input id="lp-font-body" list="lp-fonts" placeholder="默认">
+      </label>
+      <label class="lp-row">
+        <span>标题字体</span>
+        <input id="lp-font-title" list="lp-fonts" placeholder="默认">
+      </label>
+      <label class="lp-row">
+        <span>生僻字注音</span>
+        <input id="lp-gloss" class="lp-switch" type="checkbox" role="switch">
+      </label>
+      <label class="lp-row" id="lp-gloss-click-row">
+        <span>点击单字注音</span>
+        <input id="lp-gloss-click" class="lp-switch" type="checkbox" role="switch">
+      </label>
+      <label class="lp-row" title="标注正文里的典故，点击在右侧查看出处与释义">
+        <span>典故标注</span>
+        <input id="lp-allusion" class="lp-switch" type="checkbox" role="switch">
+      </label>
+      <label class="lp-row" title="标题、作者、首句与划词时浮出的搜索按钮">
+        <span>快捷搜索</span>
+        <input id="lp-hover-search" class="lp-switch" type="checkbox" role="switch">
+      </label>
+      <datalist id="lp-fonts"></datalist>
+      <div class="lp-foot">此处改动只作用于展开页，不回写设置页。</div>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="card" id="card" data-orient="v" data-size="m">
+      <div class="paper"><div class="empty">载入中…</div></div>
+      <span class="fav-hotzone" aria-hidden="true"></span>
+      <button type="button" class="paper-fav" id="paper-fav" data-on="false" title="收藏" aria-label="收藏"></button>
+    </div>
+    <div class="ai-words" id="ai-words" hidden></div>
+  </main>
+
+  <div class="toast" id="toast" hidden></div>
+  <button type="button" class="fab-next" id="fab-next" title="下一首" aria-label="下一首">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h4.5c1.1 0 2-.6 2.7-1.6l5.6-7.8c.7-1 1.6-1.6 2.7-1.6H21"/><path d="M18 3l3 3-3 3"/><path d="M2 6h4.5c1.1 0 2 .6 2.7 1.6l.4.5"/><path d="M13.5 15.4l.4.5c.7 1 1.6 1.6 2.7 1.6H21"/><path d="M18 14l3 3-3 3"/></svg>
+  </button>
+  <button type="button" class="line-search sel-search" id="sel-search" title="在古诗文网搜索选中文本" aria-label="在古诗文网搜索选中文本">
+    <img src="icons/gushiwen.ico" alt="">
+  </button>
+  <button type="button" class="line-search sel-search han-search" id="han-btn" title="在汉典查这个字" aria-label="在汉典查这个字">
+    <img src="icons/zdic.svg" alt="">
+  </button>
+  <button type="button" class="line-search sel-search" id="local-btn" title="在扩展内搜索选中文本" aria-label="在扩展内搜索选中文本">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 14 14"/></svg>
+  </button>
+  <canvas class="snow" id="snow"></canvas>
+  <script type="module" src="poem.js"></script>
+</body>
+</html>

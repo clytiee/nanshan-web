@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>元素图文 · 南山 · 名物词表</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="vocab.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>名物词表</h1>
+      <p class="sub">「找相似」用的名词表。按拼音排序、按首字母分段；删掉的词即时不再参与比对，新增的词要重建索引后才会命中。</p>
+    </header>
+
+    <section class="block">
+      <div class="v-chart" id="v-chart"></div>
+      <div class="v-bar">
+        <input id="v-q" type="search" placeholder="按字搜索，如「相思」" autocomplete="off" spellcheck="false">
+        <span class="v-count" id="v-count"></span>
+        <button class="v-btn ghost" id="v-graph" type="button" title="以搜索框的词为中心看名物关系；没填就取列表第一行">关系图</button>
+        <a class="v-btn ghost" id="v-fill" href="filler.html" target="_blank" title="用名物词与词牌随机拼一首词">随机填词</a>
+        <span class="v-modes">
+          <button class="v-mode" type="button" data-mode="list">列表</button>
+          <button class="v-mode" type="button" data-mode="tags">标签</button>
+        </span>
+      </div>
+      <div class="v-bar">
+        <span class="v-lab">首数</span>
+        <input id="v-min" type="number" min="0" step="1" placeholder="最小" class="v-num">
+        <span class="v-lab">–</span>
+        <input id="v-max" type="number" min="0" step="1" placeholder="最大" class="v-num">
+        <span class="v-lab">字数</span>
+        <input id="v-len-min" type="number" min="2" max="5" step="1" placeholder="最少" class="v-num short">
+        <span class="v-lab">–</span>
+        <input id="v-len-max" type="number" min="2" max="5" step="1" placeholder="最多" class="v-num short">
+      </div>
+      <div class="v-bar">
+        <input id="v-add" type="text" placeholder="新增一个名物词" autocomplete="off" spellcheck="false" maxlength="5">
+        <button class="v-btn" id="v-add-btn" type="button">新增</button>
+        <button class="v-btn ghost" id="v-export" type="button" title="导出成 scripts/similar-edits.json，重跑 build-similar.mjs 即全端生效">导出</button>
+        <button class="v-btn ghost" id="v-import" type="button" title="导入别的机器导出的 similar-edits.json，按词取时间较新的那条">导入</button>
+        <button class="v-btn ghost" id="v-copy" type="button" title="把与「导出」相同的内容复制到剪贴板">复制</button>
+        <button class="v-btn ghost" id="v-tag-export" type="button" title="导出合并后的 term-tags.json，放回 scripts/ 重跑构建即固化标签">导出标签</button>
+        <input id="v-import-file" type="file" accept=".json,application/json" hidden>
+      </div>
+      <div class="v-tagbar" id="v-tagbar"></div>
+      <p class="hint" id="v-tip">含字关系的词折叠成簇：如「长相思」收在「相思」下，点 ▸ 展开。筛选只作用于显示，删除与新增照旧。删除即时生效（只在本机）；新增要重建索引才会命中。要让改动写进索引、带到别的设备：把别处的 similar-edits.json 用「导入」并进来，再点「导出」把合并结果放回仓库 scripts/，跑一次 scripts/build-similar.mjs。</p>
+      <div class="v-alpha" id="v-alpha"></div>
+      <div class="v-list" id="v-list"></div>
+    </section>
+  </main>
+  <script type="module" src="vocab.js"></script>
+</body>
+</html>

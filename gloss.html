@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>元素图文 · 南山 · 释义库</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="history.css">
+  <link rel="stylesheet" href="gloss.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">释义库</div>
+    <input id="search" type="search" placeholder="搜索词、诗题、作者、释义…">
+    <div class="top-actions">
+      <span class="count" id="count"></span>
+      <button class="btn" id="export">导出 JSON</button>
+      <button class="btn" id="back">返回读诗</button>
+    </div>
+  </header>
+
+  <main class="list" id="list">
+    <div class="empty" id="empty">还没有释义记录。在诗文页打开「AI 释义」开关后划词即可。</div>
+  </main>
+  <div class="more" id="more"></div>
+
+  <script type="module" src="gloss.js"></script>
+</body>
+</html>

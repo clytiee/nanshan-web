@@ -1,0 +1,103 @@
+/* 释义库：列表沿用历史页的骨架，这里只补展开区与标记 */
+.count {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--ink-faint);
+  align-self: center;
+}
+
+.item .w {
+  font-family: var(--font-title);
+  font-size: 19px;
+  color: var(--ink);
+  letter-spacing: 0.06em;
+}
+
+.item .tags {
+  float: right;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.tag {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  line-height: 1;
+  padding: 3px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-border);
+  color: var(--ink-faint);
+}
+
+.item .quote {
+  margin-top: 5px;
+  font-size: 16px;
+  color: var(--ink-soft);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.entry { margin-bottom: 8px; }
+.entry .item:hover { border-color: color-mix(in srgb, var(--accent) 30%, transparent); }
+
+/* 展开的结构化释义 */
+.body {
+  margin: -2px 0 10px;
+  padding: 12px 16px 14px;
+  border: 1px solid var(--ui-border);
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+  background: color-mix(in srgb, var(--surface) 30%, var(--ui-bg));
+}
+.body .aig { display: flex; flex-direction: column; gap: 10px; }
+.body .aig-row { display: flex; flex-direction: column; gap: 3px; }
+.body .aig-k {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--ink-faint);
+  text-align: left;
+}
+.body .aig-k:empty { display: none; }
+.body .aig-val { font-size: 18px; line-height: 1.75; text-align: left;}
+.body .aig-pinyin { font-family: var(--font-ui); font-size: 13px; color: var(--accent); }
+.body .aig-para { margin: 0; overflow-wrap: anywhere; }
+.body .aig-oli { margin: 0; padding-left: 1.4em; }
+.body .aig-allu { margin: 2px 0 6px; }
+.body .aig-allu-head { font-family: var(--font-ui); font-size: 12px; color: var(--accent); }
+.body .aig-allu-quote { font-size: 15px; color: var(--ink-soft); }
+.body .aig-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.body .aig-chip {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-border);
+  color: var(--ink-soft);
+}
+
+.body .meta {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--ui-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--ink-faint);
+}
+.body .meta .grow { flex: 1 1 auto; }
+.body .acts { display: flex; gap: 8px; margin-top: 10px; }
+.body .acts .btn { padding: 5px 10px; font-size: 12px; }
+
+
+/* 书证原文里被解释的那个词：朱红底纹，小圆角 */
+.aig-kw {
+  background: color-mix(in srgb, var(--accent, #8c2b22) 80%, transparent);
+  color: var(--surface, #f5ecd8);
+  border-radius: 3px;
+  padding: 0 3px;
+}

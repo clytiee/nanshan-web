@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>元素图文 · 南山 · 随机填词</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="filler.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>随机填词</h1>
+      <p class="sub">随手抓一个词牌，按词谱的字数把名物词两两填进去：只求句读合谱、字面眼熟，不管平仄与文意。</p>
+    </header>
+
+    <section class="block f-block">
+      <div class="f-bar">
+        <button class="f-btn" id="f-again" type="button">再填一首</button>
+        <button class="f-btn ghost" id="f-tune" type="button" title="换一个词牌">换词牌</button>
+        <button class="f-btn ghost" id="f-copy" type="button">复制</button>
+        <span class="f-meta" id="f-meta"></span>
+      </div>
+      <article class="f-paper" id="f-paper">
+        <h2 class="f-title" id="f-title">词牌</h2>
+        <div class="f-body" id="f-body">正在读取词谱…</div>
+      </article>
+      <p class="hint" id="f-tip">名物词取自「找相似」的词表（全库 100 首以上）；句末标点按词谱的句、逗上，「句」都押同一个韵，逗句不押。</p>
+    </section>
+  </main>
+  <script type="module" src="filler.js"></script>
+</body>
+</html>

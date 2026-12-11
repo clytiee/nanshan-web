@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>元素图文 · 南山 · 名物关系图</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="graph.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>名物关系图</h1>
+      <p class="sub">以某个名物词为中心，一圈是常与它同诗出现的词；线越粗，共见的诗越多。点邻居换中心，左边可以退回上一级。</p>
+    </header>
+
+    <section class="block g-block">
+      <div class="g-bar">
+        <input id="g-q" type="search" list="g-terms" placeholder="搜一个名物词，如「明月」" autocomplete="off" spellcheck="false">
+        <datalist id="g-terms"></datalist>
+        <button class="g-btn ghost" id="g-back" type="button">← 上一级</button>
+        <label class="g-count" title="最多画多少个邻居（10–100），螺旋排布下影响圈数">
+          个数
+          <input id="g-count" type="number" min="10" max="100" step="5" value="60">
+        </label>
+        <button class="g-btn ghost" id="g-shape" type="button" title="邻居按共现强弱排成环，或排成一条螺旋">环形排列</button>
+        <button class="g-btn ghost" id="g-color" type="button" title="圆的颜色按朝代算，还是按词的标签算">按朝代着色</button>
+        <button class="g-btn ghost" id="g-label" type="button" title="标签放在圆内还是圆外">文字在圆内</button>
+      </div>
+      <div class="g-dyn" id="g-dyn"></div>
+      <div class="g-stage" id="g-stage">
+        <canvas id="g-canvas"></canvas>
+        <button class="g-full-ico" id="g-full" type="button" title="全屏查看（Esc 退出）">⛶</button>
+        <div class="g-legend" id="g-legend"></div>
+        <div class="g-tip" id="g-tip" hidden></div>
+      </div>
+      <p class="hint" id="g-info">正在读取关系图…</p>
+      <details class="g-read">
+        <summary>怎么读这张图</summary>
+        <ul>
+          <li><b>圆的大小</b>：这个词在全库多少首诗里出现过（首数越多圆越大）。</li>
+          <li><b>圆的颜色</b>：默认按主朝代上色，图例列出当前一圈邻居出现过的朝代；灰褐色表示「其他」或朝代太杂。</li>
+          <li><b>按标签着色</b>：切成按词的粗标签（自然、时节、人物、动作、情感、器物、身体、色味、抽象）上色，灰褐色是没标到的词。标签只覆盖核心词，且是机器粗标的，仅供参考。</li>
+          <li><b>线的粗细</b>：与中心词同诗共见的首数，越粗越常一起出现。</li>
+          <li><b>个数</b>：最多画多少个邻居（10–100）；螺旋排布时词多则多绕几圈。</li>
+          <li><b>排列方式</b>：环形是从 12 点起顺时针、由强到弱；螺旋是从中心往外绕，越早出现越靠里、越强。</li>
+          <li><b>圈的位置</b>：按共现强度从内到外排，内圈是关系最近的词。</li>
+          <li><b>点圆</b>：换中心词；左边「上一级」退回。</li>
+          <li><b>朝代按钮</b>：只留该朝代写过诗的邻居，线和提示里的数字仍按全库共现算。</li>
+          <li><b>文字在圆内 / 圆外</b>：只影响标签位置，不影响数据。</li>
+          <li><b>数据范围</b>：只收全库出现 150 首以上的词（3635 个），太稀有的词在图里查不到。</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <script type="module" src="graph.js"></script>
+</body>
+</html>

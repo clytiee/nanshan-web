@@ -1,0 +1,2748 @@
+{
+  "version": 1,
+  "builtAt": "2026-12-05T17:58:44.514Z",
+  "shardSize": 200,
+  "total": 178151,
+  "groups": [
+    {
+      "key": "selected",
+      "label": "精选集",
+      "mode": "books",
+      "defaultOpen": true,
+      "pools": [
+        "selected"
+      ]
+    },
+    {
+      "key": "core",
+      "label": "chinese-poetry",
+      "mode": "books",
+      "pools": [
+        "core"
+      ]
+    },
+    {
+      "key": "composite",
+      "label": "综合",
+      "mode": "composite",
+      "pools": [
+        "tang",
+        "songci",
+        "zdic",
+        "guwendao",
+        "yuanqu300"
+      ]
+    },
+    {
+      "key": "ciji",
+      "label": "词集",
+      "mode": "books",
+      "pools": [
+        "ciji",
+        "songmingjiaci"
+      ]
+    },
+    {
+      "key": "shiji",
+      "label": "诗集",
+      "mode": "books",
+      "pools": [
+        "shiji"
+      ]
+    },
+    {
+      "key": "authors",
+      "label": "按作者",
+      "mode": "authors",
+      "pools": []
+    }
+  ],
+  "pools": [
+    {
+      "key": "selected",
+      "label": "精选集",
+      "enabled": true,
+      "count": 608,
+      "shards": [
+        "guoxuehuicui/songcisanbaishou-001.ndjson",
+        "selected/juemiaohaoci-001.ndjson",
+        "guoxuehuicui/_tail-01.ndjson",
+        "selected/_tail-02.ndjson"
+      ],
+      "collections": {
+        "宋词三百首": 294,
+        "绝妙好词": 314
+      },
+      "collectionShards": {
+        "宋词三百首": [
+          "guoxuehuicui/songcisanbaishou-001.ndjson"
+        ],
+        "绝妙好词": [
+          "selected/juemiaohaoci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "core",
+      "label": "chinese-poetry",
+      "enabled": true,
+      "count": 1321,
+      "shards": [
+        "core/shijing-001.ndjson",
+        "core/songcisanbaishou-001.ndjson",
+        "core/tangshisanbaishou-001.ndjson",
+        "core/qianjiashi-001.ndjson",
+        "core/_tail-01.ndjson",
+        "core/_tail-02.ndjson",
+        "core/_tail-03.ndjson"
+      ],
+      "collections": {
+        "诗经": 293,
+        "宋词三百首": 280,
+        "唐诗三百首": 363,
+        "楚辞": 53,
+        "水墨唐诗": 106,
+        "千家诗": 226
+      },
+      "collectionShards": {
+        "诗经": [
+          "core/shijing-001.ndjson"
+        ],
+        "宋词三百首": [
+          "core/songcisanbaishou-001.ndjson"
+        ],
+        "唐诗三百首": [
+          "core/tangshisanbaishou-001.ndjson"
+        ],
+        "千家诗": [
+          "core/qianjiashi-001.ndjson"
+        ],
+        "楚辞": [
+          "core/_tail-02.ndjson"
+        ],
+        "水墨唐诗": [
+          "core/_tail-02.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "su_shi",
+      "label": "苏轼词集",
+      "enabled": true,
+      "count": 350,
+      "shards": [
+        "su_shi/quansongci-001.ndjson",
+        "su_shi/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 350
+      },
+      "collectionShards": {
+        "全宋词": [
+          "su_shi/quansongci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "ouyang_xiu",
+      "label": "欧阳修词集",
+      "enabled": true,
+      "count": 231,
+      "shards": [
+        "ouyang_xiu/quansongci-001.ndjson",
+        "ouyang_xiu/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 231
+      },
+      "collectionShards": {
+        "全宋词": [
+          "ouyang_xiu/quansongci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "xin_qiji",
+      "label": "辛弃疾词集",
+      "enabled": true,
+      "count": 615,
+      "shards": [
+        "xin_qiji/quansongci-001.ndjson",
+        "xin_qiji/quansongci-002.ndjson",
+        "xin_qiji/quansongci-003.ndjson",
+        "xin_qiji/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 615
+      },
+      "collectionShards": {
+        "全宋词": [
+          "xin_qiji/quansongci-001.ndjson",
+          "xin_qiji/quansongci-003.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "yan_jidao",
+      "label": "晏几道词集",
+      "enabled": true,
+      "count": 243,
+      "shards": [
+        "yan_jidao/quansongci-001.ndjson",
+        "yan_jidao/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 243
+      },
+      "collectionShards": {
+        "全宋词": [
+          "yan_jidao/quansongci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "wu_wenying",
+      "label": "吴文英词集",
+      "enabled": true,
+      "count": 309,
+      "shards": [
+        "wu_wenying/quansongci-001.ndjson",
+        "wu_wenying/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 309
+      },
+      "collectionShards": {
+        "全宋词": [
+          "wu_wenying/quansongci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "li_qing_zhao",
+      "label": "李清照词集",
+      "enabled": true,
+      "count": 46,
+      "shards": [
+        "li_qing_zhao/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 46
+      },
+      "collectionShards": {
+        "全宋词": [
+          "li_qing_zhao/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "liu_yong",
+      "label": "柳永词集",
+      "enabled": true,
+      "count": 200,
+      "shards": [
+        "liu_yong/quansongci-001.ndjson"
+      ],
+      "collections": {
+        "全宋词": 200
+      },
+      "collectionShards": {
+        "全宋词": [
+          "liu_yong/quansongci-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "fan_zhong_yan",
+      "label": "范仲淹词集",
+      "enabled": true,
+      "count": 3,
+      "shards": [
+        "fan_zhong_yan/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 3
+      },
+      "collectionShards": {
+        "全宋词": [
+          "fan_zhong_yan/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "yan_shu",
+      "label": "晏殊词集",
+      "enabled": true,
+      "count": 131,
+      "shards": [
+        "yan_shu/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 131
+      },
+      "collectionShards": {
+        "全宋词": [
+          "yan_shu/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "jiang_kui",
+      "label": "姜夔词集",
+      "enabled": true,
+      "count": 67,
+      "shards": [
+        "jiang_kui/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 67
+      },
+      "collectionShards": {
+        "全宋词": [
+          "jiang_kui/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "zhou_bang_yan",
+      "label": "周邦彦词集",
+      "enabled": true,
+      "count": 165,
+      "shards": [
+        "zhou_bang_yan/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 165
+      },
+      "collectionShards": {
+        "全宋词": [
+          "zhou_bang_yan/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "yue_fei",
+      "label": "岳飞词集",
+      "enabled": true,
+      "count": 2,
+      "shards": [
+        "yue_fei/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 2
+      },
+      "collectionShards": {
+        "全宋词": [
+          "yue_fei/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "wen_tian_xiang",
+      "label": "文天祥词集",
+      "enabled": true,
+      "count": 8,
+      "shards": [
+        "wen_tian_xiang/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 8
+      },
+      "collectionShards": {
+        "全宋词": [
+          "wen_tian_xiang/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "jiang_jie",
+      "label": "蒋捷词集",
+      "enabled": true,
+      "count": 96,
+      "shards": [
+        "jiang_jie/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 96
+      },
+      "collectionShards": {
+        "全宋词": [
+          "jiang_jie/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "li_yu",
+      "label": "李煜词集",
+      "enabled": true,
+      "count": 15,
+      "shards": [
+        "li_yu/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 15
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "li_yu/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "wang_wei",
+      "label": "王维诗集",
+      "enabled": true,
+      "count": 374,
+      "shards": [
+        "wang_wei/quantangshi-001.ndjson",
+        "wang_wei/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 374
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "wang_wei/quantangshi-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "wen_ting_yun",
+      "label": "温庭筠诗集",
+      "enabled": true,
+      "count": 424,
+      "shards": [
+        "wen_ting_yun/quantangshi-001.ndjson",
+        "wen_ting_yun/quantangshi-002.ndjson",
+        "wen_ting_yun/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 424
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "wen_ting_yun/quantangshi-001.ndjson",
+          "wen_ting_yun/quantangshi-002.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "cen_shen",
+      "label": "岑参诗集",
+      "enabled": true,
+      "count": 401,
+      "shards": [
+        "cen_shen/quantangshi-001.ndjson",
+        "cen_shen/quantangshi-002.ndjson",
+        "cen_shen/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 401
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "cen_shen/quantangshi-001.ndjson",
+          "cen_shen/quantangshi-002.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "gao_shi",
+      "label": "高适诗集",
+      "enabled": true,
+      "count": 263,
+      "shards": [
+        "gao_shi/quantangshi-001.ndjson",
+        "gao_shi/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 263
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "gao_shi/quantangshi-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "wei_zhuang",
+      "label": "韦庄诗集",
+      "enabled": true,
+      "count": 376,
+      "shards": [
+        "wei_zhuang/quantangshi-001.ndjson",
+        "wei_zhuang/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 1,
+        "全唐诗": 375
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "wei_zhuang/quantangshi-001.ndjson"
+        ],
+        "全宋词": [
+          "wei_zhuang/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "xue_tao",
+      "label": "薛涛诗集",
+      "enabled": true,
+      "count": 94,
+      "shards": [
+        "xue_tao/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 94
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "xue_tao/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "feng_yan_si",
+      "label": "冯延巳词集",
+      "enabled": true,
+      "count": 84,
+      "shards": [
+        "feng_yan_si/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 84
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "feng_yan_si/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "tao_yuan_ming",
+      "label": "陶渊明诗集",
+      "enabled": true,
+      "count": 123,
+      "shards": [
+        "tao_yuan_ming/_tail-01.ndjson"
+      ],
+      "collections": {
+        "陶渊明集": 123
+      },
+      "collectionShards": {
+        "陶渊明集": [
+          "tao_yuan_ming/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "cao_pi",
+      "label": "曹丕诗集",
+      "enabled": true,
+      "count": 59,
+      "shards": [
+        "cao_pi/_tail-01.ndjson"
+      ],
+      "collections": {
+        "曹丕集": 59
+      },
+      "collectionShards": {
+        "曹丕集": [
+          "cao_pi/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "cao_zhi",
+      "label": "曹植诗集",
+      "enabled": true,
+      "count": 156,
+      "shards": [
+        "cao_zhi/_tail-01.ndjson"
+      ],
+      "collections": {
+        "曹植集": 156
+      },
+      "collectionShards": {
+        "曹植集": [
+          "cao_zhi/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "xie_dao_yun",
+      "label": "谢道韫诗集",
+      "enabled": true,
+      "count": 3,
+      "shards": [
+        "xie_dao_yun/_tail-01.ndjson"
+      ],
+      "collections": {
+        "谢道韫集": 3
+      },
+      "collectionShards": {
+        "谢道韫集": [
+          "xie_dao_yun/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "zhang_ke_jiu",
+      "label": "张可久曲集",
+      "enabled": true,
+      "count": 825,
+      "shards": [
+        "zhang_ke_jiu/zhangkejiuquji-001.ndjson",
+        "zhang_ke_jiu/zhangkejiuquji-002.ndjson",
+        "zhang_ke_jiu/zhangkejiuquji-003.ndjson",
+        "zhang_ke_jiu/zhangkejiuquji-004.ndjson",
+        "zhang_ke_jiu/_tail-01.ndjson"
+      ],
+      "collections": {
+        "张可久曲集": 825
+      },
+      "collectionShards": {
+        "张可久曲集": [
+          "zhang_ke_jiu/zhangkejiuquji-001.ndjson",
+          "zhang_ke_jiu/zhangkejiuquji-004.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "cao_cao",
+      "label": "曹操诗集",
+      "enabled": true,
+      "count": 26,
+      "shards": [
+        "cao_cao/_tail-01.ndjson"
+      ],
+      "collections": {
+        "曹操诗集": 26
+      },
+      "collectionShards": {
+        "曹操诗集": [
+          "cao_cao/_tail-01.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "tang",
+      "label": "全唐诗",
+      "enabled": false,
+      "count": 57235,
+      "shards": [
+        "tang/quantangshi-001.ndjson",
+        "tang/quantangshi-002.ndjson",
+        "tang/quantangshi-003.ndjson",
+        "tang/quantangshi-004.ndjson",
+        "tang/quantangshi-005.ndjson",
+        "tang/quantangshi-006.ndjson",
+        "tang/quantangshi-007.ndjson",
+        "tang/quantangshi-008.ndjson",
+        "tang/quantangshi-009.ndjson",
+        "tang/quantangshi-010.ndjson",
+        "tang/quantangshi-011.ndjson",
+        "tang/quantangshi-012.ndjson",
+        "tang/quantangshi-013.ndjson",
+        "tang/quantangshi-014.ndjson",
+        "tang/quantangshi-015.ndjson",
+        "tang/quantangshi-016.ndjson",
+        "tang/quantangshi-017.ndjson",
+        "tang/quantangshi-018.ndjson",
+        "tang/quantangshi-019.ndjson",
+        "tang/quantangshi-020.ndjson",
+        "tang/quantangshi-021.ndjson",
+        "tang/quantangshi-022.ndjson",
+        "tang/quantangshi-023.ndjson",
+        "tang/quantangshi-024.ndjson",
+        "tang/quantangshi-025.ndjson",
+        "tang/quantangshi-026.ndjson",
+        "tang/quantangshi-027.ndjson",
+        "tang/quantangshi-028.ndjson",
+        "tang/quantangshi-029.ndjson",
+        "tang/quantangshi-030.ndjson",
+        "tang/quantangshi-031.ndjson",
+        "tang/quantangshi-032.ndjson",
+        "tang/quantangshi-033.ndjson",
+        "tang/quantangshi-034.ndjson",
+        "tang/quantangshi-035.ndjson",
+        "tang/quantangshi-036.ndjson",
+        "tang/quantangshi-037.ndjson",
+        "tang/quantangshi-038.ndjson",
+        "tang/quantangshi-039.ndjson",
+        "tang/quantangshi-040.ndjson",
+        "tang/quantangshi-041.ndjson",
+        "tang/quantangshi-042.ndjson",
+        "tang/quantangshi-043.ndjson",
+        "tang/quantangshi-044.ndjson",
+        "tang/quantangshi-045.ndjson",
+        "tang/quantangshi-046.ndjson",
+        "tang/quantangshi-047.ndjson",
+        "tang/quantangshi-048.ndjson",
+        "tang/quantangshi-049.ndjson",
+        "tang/quantangshi-050.ndjson",
+        "tang/quantangshi-051.ndjson",
+        "tang/quantangshi-052.ndjson",
+        "tang/quantangshi-053.ndjson",
+        "tang/quantangshi-054.ndjson",
+        "tang/quantangshi-055.ndjson",
+        "tang/quantangshi-056.ndjson",
+        "tang/quantangshi-057.ndjson",
+        "tang/quantangshi-058.ndjson",
+        "tang/quantangshi-059.ndjson",
+        "tang/quantangshi-060.ndjson",
+        "tang/quantangshi-061.ndjson",
+        "tang/quantangshi-062.ndjson",
+        "tang/quantangshi-063.ndjson",
+        "tang/quantangshi-064.ndjson",
+        "tang/quantangshi-065.ndjson",
+        "tang/quantangshi-066.ndjson",
+        "tang/quantangshi-067.ndjson",
+        "tang/quantangshi-068.ndjson",
+        "tang/quantangshi-069.ndjson",
+        "tang/quantangshi-070.ndjson",
+        "tang/quantangshi-071.ndjson",
+        "tang/quantangshi-072.ndjson",
+        "tang/quantangshi-073.ndjson",
+        "tang/quantangshi-074.ndjson",
+        "tang/quantangshi-075.ndjson",
+        "tang/quantangshi-076.ndjson",
+        "tang/quantangshi-077.ndjson",
+        "tang/quantangshi-078.ndjson",
+        "tang/quantangshi-079.ndjson",
+        "tang/quantangshi-080.ndjson",
+        "tang/quantangshi-081.ndjson",
+        "tang/quantangshi-082.ndjson",
+        "tang/quantangshi-083.ndjson",
+        "tang/quantangshi-084.ndjson",
+        "tang/quantangshi-085.ndjson",
+        "tang/quantangshi-086.ndjson",
+        "tang/quantangshi-087.ndjson",
+        "tang/quantangshi-088.ndjson",
+        "tang/quantangshi-089.ndjson",
+        "tang/quantangshi-090.ndjson",
+        "tang/quantangshi-091.ndjson",
+        "tang/quantangshi-092.ndjson",
+        "tang/quantangshi-093.ndjson",
+        "tang/quantangshi-094.ndjson",
+        "tang/quantangshi-095.ndjson",
+        "tang/quantangshi-096.ndjson",
+        "tang/quantangshi-097.ndjson",
+        "tang/quantangshi-098.ndjson",
+        "tang/quantangshi-099.ndjson",
+        "tang/quantangshi-100.ndjson",
+        "tang/quantangshi-101.ndjson",
+        "tang/quantangshi-102.ndjson",
+        "tang/quantangshi-103.ndjson",
+        "tang/quantangshi-104.ndjson",
+        "tang/quantangshi-105.ndjson",
+        "tang/quantangshi-106.ndjson",
+        "tang/quantangshi-107.ndjson",
+        "tang/quantangshi-108.ndjson",
+        "tang/quantangshi-109.ndjson",
+        "tang/quantangshi-110.ndjson",
+        "tang/quantangshi-111.ndjson",
+        "tang/quantangshi-112.ndjson",
+        "tang/quantangshi-113.ndjson",
+        "tang/quantangshi-114.ndjson",
+        "tang/quantangshi-115.ndjson",
+        "tang/quantangshi-116.ndjson",
+        "tang/quantangshi-117.ndjson",
+        "tang/quantangshi-118.ndjson",
+        "tang/quantangshi-119.ndjson",
+        "tang/quantangshi-120.ndjson",
+        "tang/quantangshi-121.ndjson",
+        "tang/quantangshi-122.ndjson",
+        "tang/quantangshi-123.ndjson",
+        "tang/quantangshi-124.ndjson",
+        "tang/quantangshi-125.ndjson",
+        "tang/quantangshi-126.ndjson",
+        "tang/quantangshi-127.ndjson",
+        "tang/quantangshi-128.ndjson",
+        "tang/quantangshi-129.ndjson",
+        "tang/quantangshi-130.ndjson",
+        "tang/quantangshi-131.ndjson",
+        "tang/quantangshi-132.ndjson",
+        "tang/quantangshi-133.ndjson",
+        "tang/quantangshi-134.ndjson",
+        "tang/quantangshi-135.ndjson",
+        "tang/quantangshi-136.ndjson",
+        "tang/quantangshi-137.ndjson",
+        "tang/quantangshi-138.ndjson",
+        "tang/quantangshi-139.ndjson",
+        "tang/quantangshi-140.ndjson",
+        "tang/quantangshi-141.ndjson",
+        "tang/quantangshi-142.ndjson",
+        "tang/quantangshi-143.ndjson",
+        "tang/quantangshi-144.ndjson",
+        "tang/quantangshi-145.ndjson",
+        "tang/quantangshi-146.ndjson",
+        "tang/quantangshi-147.ndjson",
+        "tang/quantangshi-148.ndjson",
+        "tang/quantangshi-149.ndjson",
+        "tang/quantangshi-150.ndjson",
+        "tang/quantangshi-151.ndjson",
+        "tang/quantangshi-152.ndjson",
+        "tang/quantangshi-153.ndjson",
+        "tang/quantangshi-154.ndjson",
+        "tang/quantangshi-155.ndjson",
+        "tang/quantangshi-156.ndjson",
+        "tang/quantangshi-157.ndjson",
+        "tang/quantangshi-158.ndjson",
+        "tang/quantangshi-159.ndjson",
+        "tang/quantangshi-160.ndjson",
+        "tang/quantangshi-161.ndjson",
+        "tang/quantangshi-162.ndjson",
+        "tang/quantangshi-163.ndjson",
+        "tang/quantangshi-164.ndjson",
+        "tang/quantangshi-165.ndjson",
+        "tang/quantangshi-166.ndjson",
+        "tang/quantangshi-167.ndjson",
+        "tang/quantangshi-168.ndjson",
+        "tang/quantangshi-169.ndjson",
+        "tang/quantangshi-170.ndjson",
+        "tang/quantangshi-171.ndjson",
+        "tang/quantangshi-172.ndjson",
+        "tang/quantangshi-173.ndjson",
+        "tang/quantangshi-174.ndjson",
+        "tang/quantangshi-175.ndjson",
+        "tang/quantangshi-176.ndjson",
+        "tang/quantangshi-177.ndjson",
+        "tang/quantangshi-178.ndjson",
+        "tang/quantangshi-179.ndjson",
+        "tang/quantangshi-180.ndjson",
+        "tang/quantangshi-181.ndjson",
+        "tang/quantangshi-182.ndjson",
+        "tang/quantangshi-183.ndjson",
+        "tang/quantangshi-184.ndjson",
+        "tang/quantangshi-185.ndjson",
+        "tang/quantangshi-186.ndjson",
+        "tang/quantangshi-187.ndjson",
+        "tang/quantangshi-188.ndjson",
+        "tang/quantangshi-189.ndjson",
+        "tang/quantangshi-190.ndjson",
+        "tang/quantangshi-191.ndjson",
+        "tang/quantangshi-192.ndjson",
+        "tang/quantangshi-193.ndjson",
+        "tang/quantangshi-194.ndjson",
+        "tang/quantangshi-195.ndjson",
+        "tang/quantangshi-196.ndjson",
+        "tang/quantangshi-197.ndjson",
+        "tang/quantangshi-198.ndjson",
+        "tang/quantangshi-199.ndjson",
+        "tang/quantangshi-200.ndjson",
+        "tang/quantangshi-201.ndjson",
+        "tang/quantangshi-202.ndjson",
+        "tang/quantangshi-203.ndjson",
+        "tang/quantangshi-204.ndjson",
+        "tang/quantangshi-205.ndjson",
+        "tang/quantangshi-206.ndjson",
+        "tang/quantangshi-207.ndjson",
+        "tang/quantangshi-208.ndjson",
+        "tang/quantangshi-209.ndjson",
+        "tang/quantangshi-210.ndjson",
+        "tang/quantangshi-211.ndjson",
+        "tang/quantangshi-212.ndjson",
+        "tang/quantangshi-213.ndjson",
+        "tang/quantangshi-214.ndjson",
+        "tang/quantangshi-215.ndjson",
+        "tang/quantangshi-216.ndjson",
+        "tang/quantangshi-217.ndjson",
+        "tang/quantangshi-218.ndjson",
+        "tang/quantangshi-219.ndjson",
+        "tang/quantangshi-220.ndjson",
+        "tang/quantangshi-221.ndjson",
+        "tang/quantangshi-222.ndjson",
+        "tang/quantangshi-223.ndjson",
+        "tang/quantangshi-224.ndjson",
+        "tang/quantangshi-225.ndjson",
+        "tang/quantangshi-226.ndjson",
+        "tang/quantangshi-227.ndjson",
+        "tang/quantangshi-228.ndjson",
+        "tang/quantangshi-229.ndjson",
+        "tang/quantangshi-230.ndjson",
+        "tang/quantangshi-231.ndjson",
+        "tang/quantangshi-232.ndjson",
+        "tang/quantangshi-233.ndjson",
+        "tang/quantangshi-234.ndjson",
+        "tang/quantangshi-235.ndjson",
+        "tang/quantangshi-236.ndjson",
+        "tang/quantangshi-237.ndjson",
+        "tang/quantangshi-238.ndjson",
+        "tang/quantangshi-239.ndjson",
+        "tang/quantangshi-240.ndjson",
+        "tang/quantangshi-241.ndjson",
+        "tang/quantangshi-242.ndjson",
+        "tang/quantangshi-243.ndjson",
+        "tang/quantangshi-244.ndjson",
+        "tang/quantangshi-245.ndjson",
+        "tang/quantangshi-246.ndjson",
+        "tang/quantangshi-247.ndjson",
+        "tang/quantangshi-248.ndjson",
+        "tang/quantangshi-249.ndjson",
+        "tang/quantangshi-250.ndjson",
+        "tang/quantangshi-251.ndjson",
+        "tang/quantangshi-252.ndjson",
+        "tang/quantangshi-253.ndjson",
+        "tang/quantangshi-254.ndjson",
+        "tang/quantangshi-255.ndjson",
+        "tang/quantangshi-256.ndjson",
+        "tang/quantangshi-257.ndjson",
+        "tang/quantangshi-258.ndjson",
+        "tang/quantangshi-259.ndjson",
+        "tang/quantangshi-260.ndjson",
+        "tang/quantangshi-261.ndjson",
+        "tang/quantangshi-262.ndjson",
+        "tang/quantangshi-263.ndjson",
+        "tang/quantangshi-264.ndjson",
+        "tang/quantangshi-265.ndjson",
+        "tang/quantangshi-266.ndjson",
+        "tang/quantangshi-267.ndjson",
+        "tang/quantangshi-268.ndjson",
+        "tang/quantangshi-269.ndjson",
+        "tang/quantangshi-270.ndjson",
+        "tang/quantangshi-271.ndjson",
+        "tang/quantangshi-272.ndjson",
+        "tang/quantangshi-273.ndjson",
+        "tang/quantangshi-274.ndjson",
+        "tang/quantangshi-275.ndjson",
+        "tang/quantangshi-276.ndjson",
+        "tang/quantangshi-277.ndjson",
+        "tang/quantangshi-278.ndjson",
+        "tang/quantangshi-279.ndjson",
+        "tang/quantangshi-280.ndjson",
+        "tang/quantangshi-281.ndjson",
+        "tang/quantangshi-282.ndjson",
+        "tang/quantangshi-283.ndjson",
+        "tang/quantangshi-284.ndjson",
+        "tang/quantangshi-285.ndjson",
+        "tang/quantangshi-286.ndjson",
+        "tang/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全唐诗": 57235
+      },
+      "collectionShards": {
+        "全唐诗": [
+          "tang/quantangshi-001.ndjson",
+          "tang/quantangshi-286.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "songci",
+      "label": "全宋词",
+      "enabled": false,
+      "count": 20889,
+      "shards": [
+        "songci/quansongci-001.ndjson",
+        "songci/quansongci-002.ndjson",
+        "songci/quansongci-003.ndjson",
+        "songci/quansongci-004.ndjson",
+        "songci/quansongci-005.ndjson",
+        "songci/quansongci-006.ndjson",
+        "songci/quansongci-007.ndjson",
+        "songci/quansongci-008.ndjson",
+        "songci/quansongci-009.ndjson",
+        "songci/quansongci-010.ndjson",
+        "songci/quansongci-011.ndjson",
+        "songci/quansongci-012.ndjson",
+        "songci/quansongci-013.ndjson",
+        "songci/quansongci-014.ndjson",
+        "songci/quansongci-015.ndjson",
+        "songci/quansongci-016.ndjson",
+        "songci/quansongci-017.ndjson",
+        "songci/quansongci-018.ndjson",
+        "songci/quansongci-019.ndjson",
+        "songci/quansongci-020.ndjson",
+        "songci/quansongci-021.ndjson",
+        "songci/quansongci-022.ndjson",
+        "songci/quansongci-023.ndjson",
+        "songci/quansongci-024.ndjson",
+        "songci/quansongci-025.ndjson",
+        "songci/quansongci-026.ndjson",
+        "songci/quansongci-027.ndjson",
+        "songci/quansongci-028.ndjson",
+        "songci/quansongci-029.ndjson",
+        "songci/quansongci-030.ndjson",
+        "songci/quansongci-031.ndjson",
+        "songci/quansongci-032.ndjson",
+        "songci/quansongci-033.ndjson",
+        "songci/quansongci-034.ndjson",
+        "songci/quansongci-035.ndjson",
+        "songci/quansongci-036.ndjson",
+        "songci/quansongci-037.ndjson",
+        "songci/quansongci-038.ndjson",
+        "songci/quansongci-039.ndjson",
+        "songci/quansongci-040.ndjson",
+        "songci/quansongci-041.ndjson",
+        "songci/quansongci-042.ndjson",
+        "songci/quansongci-043.ndjson",
+        "songci/quansongci-044.ndjson",
+        "songci/quansongci-045.ndjson",
+        "songci/quansongci-046.ndjson",
+        "songci/quansongci-047.ndjson",
+        "songci/quansongci-048.ndjson",
+        "songci/quansongci-049.ndjson",
+        "songci/quansongci-050.ndjson",
+        "songci/quansongci-051.ndjson",
+        "songci/quansongci-052.ndjson",
+        "songci/quansongci-053.ndjson",
+        "songci/quansongci-054.ndjson",
+        "songci/quansongci-055.ndjson",
+        "songci/quansongci-056.ndjson",
+        "songci/quansongci-057.ndjson",
+        "songci/quansongci-058.ndjson",
+        "songci/quansongci-059.ndjson",
+        "songci/quansongci-060.ndjson",
+        "songci/quansongci-061.ndjson",
+        "songci/quansongci-062.ndjson",
+        "songci/quansongci-063.ndjson",
+        "songci/quansongci-064.ndjson",
+        "songci/quansongci-065.ndjson",
+        "songci/quansongci-066.ndjson",
+        "songci/quansongci-067.ndjson",
+        "songci/quansongci-068.ndjson",
+        "songci/quansongci-069.ndjson",
+        "songci/quansongci-070.ndjson",
+        "songci/quansongci-071.ndjson",
+        "songci/quansongci-072.ndjson",
+        "songci/quansongci-073.ndjson",
+        "songci/quansongci-074.ndjson",
+        "songci/quansongci-075.ndjson",
+        "songci/quansongci-076.ndjson",
+        "songci/quansongci-077.ndjson",
+        "songci/quansongci-078.ndjson",
+        "songci/quansongci-079.ndjson",
+        "songci/quansongci-080.ndjson",
+        "songci/quansongci-081.ndjson",
+        "songci/quansongci-082.ndjson",
+        "songci/quansongci-083.ndjson",
+        "songci/quansongci-084.ndjson",
+        "songci/quansongci-085.ndjson",
+        "songci/quansongci-086.ndjson",
+        "songci/quansongci-087.ndjson",
+        "songci/quansongci-088.ndjson",
+        "songci/quansongci-089.ndjson",
+        "songci/quansongci-090.ndjson",
+        "songci/quansongci-091.ndjson",
+        "songci/quansongci-092.ndjson",
+        "songci/quansongci-093.ndjson",
+        "songci/quansongci-094.ndjson",
+        "songci/quansongci-095.ndjson",
+        "songci/quansongci-096.ndjson",
+        "songci/quansongci-097.ndjson",
+        "songci/quansongci-098.ndjson",
+        "songci/quansongci-099.ndjson",
+        "songci/quansongci-100.ndjson",
+        "songci/quansongci-101.ndjson",
+        "songci/quansongci-102.ndjson",
+        "songci/quansongci-103.ndjson",
+        "songci/quansongci-104.ndjson",
+        "songci/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词": 20889
+      },
+      "collectionShards": {
+        "全宋词": [
+          "songci/quansongci-001.ndjson",
+          "songci/quansongci-104.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "zdic",
+      "label": "汉典全宋词",
+      "enabled": true,
+      "count": 11277,
+      "shards": [
+        "zdic/quansongcihandian-001.ndjson",
+        "zdic/quansongcihandian-002.ndjson",
+        "zdic/quansongcihandian-003.ndjson",
+        "zdic/quansongcihandian-004.ndjson",
+        "zdic/quansongcihandian-005.ndjson",
+        "zdic/quansongcihandian-006.ndjson",
+        "zdic/quansongcihandian-007.ndjson",
+        "zdic/quansongcihandian-008.ndjson",
+        "zdic/quansongcihandian-009.ndjson",
+        "zdic/quansongcihandian-010.ndjson",
+        "zdic/quansongcihandian-011.ndjson",
+        "zdic/quansongcihandian-012.ndjson",
+        "zdic/quansongcihandian-013.ndjson",
+        "zdic/quansongcihandian-014.ndjson",
+        "zdic/quansongcihandian-015.ndjson",
+        "zdic/quansongcihandian-016.ndjson",
+        "zdic/quansongcihandian-017.ndjson",
+        "zdic/quansongcihandian-018.ndjson",
+        "zdic/quansongcihandian-019.ndjson",
+        "zdic/quansongcihandian-020.ndjson",
+        "zdic/quansongcihandian-021.ndjson",
+        "zdic/quansongcihandian-022.ndjson",
+        "zdic/quansongcihandian-023.ndjson",
+        "zdic/quansongcihandian-024.ndjson",
+        "zdic/quansongcihandian-025.ndjson",
+        "zdic/quansongcihandian-026.ndjson",
+        "zdic/quansongcihandian-027.ndjson",
+        "zdic/quansongcihandian-028.ndjson",
+        "zdic/quansongcihandian-029.ndjson",
+        "zdic/quansongcihandian-030.ndjson",
+        "zdic/quansongcihandian-031.ndjson",
+        "zdic/quansongcihandian-032.ndjson",
+        "zdic/quansongcihandian-033.ndjson",
+        "zdic/quansongcihandian-034.ndjson",
+        "zdic/quansongcihandian-035.ndjson",
+        "zdic/quansongcihandian-036.ndjson",
+        "zdic/quansongcihandian-037.ndjson",
+        "zdic/quansongcihandian-038.ndjson",
+        "zdic/quansongcihandian-039.ndjson",
+        "zdic/quansongcihandian-040.ndjson",
+        "zdic/quansongcihandian-041.ndjson",
+        "zdic/quansongcihandian-042.ndjson",
+        "zdic/quansongcihandian-043.ndjson",
+        "zdic/quansongcihandian-044.ndjson",
+        "zdic/quansongcihandian-045.ndjson",
+        "zdic/quansongcihandian-046.ndjson",
+        "zdic/quansongcihandian-047.ndjson",
+        "zdic/quansongcihandian-048.ndjson",
+        "zdic/quansongcihandian-049.ndjson",
+        "zdic/quansongcihandian-050.ndjson",
+        "zdic/quansongcihandian-051.ndjson",
+        "zdic/quansongcihandian-052.ndjson",
+        "zdic/quansongcihandian-053.ndjson",
+        "zdic/quansongcihandian-054.ndjson",
+        "zdic/quansongcihandian-055.ndjson",
+        "zdic/quansongcihandian-056.ndjson",
+        "zdic/_tail-01.ndjson"
+      ],
+      "collections": {
+        "全宋词（汉典）": 11277
+      },
+      "collectionShards": {
+        "全宋词（汉典）": [
+          "zdic/quansongcihandian-001.ndjson",
+          "zdic/quansongcihandian-056.ndjson"
+        ]
+      },
+      "shardCounts": {
+        "zdic/quansongcihandian-001.ndjson": 200,
+        "zdic/quansongcihandian-002.ndjson": 200,
+        "zdic/quansongcihandian-003.ndjson": 200,
+        "zdic/quansongcihandian-004.ndjson": 200,
+        "zdic/quansongcihandian-005.ndjson": 200,
+        "zdic/quansongcihandian-006.ndjson": 200,
+        "zdic/quansongcihandian-007.ndjson": 200,
+        "zdic/quansongcihandian-008.ndjson": 200,
+        "zdic/quansongcihandian-009.ndjson": 200,
+        "zdic/quansongcihandian-010.ndjson": 200,
+        "zdic/quansongcihandian-011.ndjson": 200,
+        "zdic/quansongcihandian-012.ndjson": 200,
+        "zdic/quansongcihandian-013.ndjson": 200,
+        "zdic/quansongcihandian-014.ndjson": 200,
+        "zdic/quansongcihandian-015.ndjson": 200,
+        "zdic/quansongcihandian-016.ndjson": 200,
+        "zdic/quansongcihandian-017.ndjson": 200,
+        "zdic/quansongcihandian-018.ndjson": 200,
+        "zdic/quansongcihandian-019.ndjson": 200,
+        "zdic/quansongcihandian-020.ndjson": 200,
+        "zdic/quansongcihandian-021.ndjson": 200,
+        "zdic/quansongcihandian-022.ndjson": 200,
+        "zdic/quansongcihandian-023.ndjson": 200,
+        "zdic/quansongcihandian-024.ndjson": 200,
+        "zdic/quansongcihandian-025.ndjson": 200,
+        "zdic/quansongcihandian-026.ndjson": 200,
+        "zdic/quansongcihandian-027.ndjson": 200,
+        "zdic/quansongcihandian-028.ndjson": 200,
+        "zdic/quansongcihandian-029.ndjson": 200,
+        "zdic/quansongcihandian-030.ndjson": 200,
+        "zdic/quansongcihandian-031.ndjson": 200,
+        "zdic/quansongcihandian-032.ndjson": 200,
+        "zdic/quansongcihandian-033.ndjson": 200,
+        "zdic/quansongcihandian-034.ndjson": 200,
+        "zdic/quansongcihandian-035.ndjson": 200,
+        "zdic/quansongcihandian-036.ndjson": 200,
+        "zdic/quansongcihandian-037.ndjson": 200,
+        "zdic/quansongcihandian-038.ndjson": 200,
+        "zdic/quansongcihandian-039.ndjson": 200,
+        "zdic/quansongcihandian-040.ndjson": 200,
+        "zdic/quansongcihandian-041.ndjson": 200,
+        "zdic/quansongcihandian-042.ndjson": 200,
+        "zdic/quansongcihandian-043.ndjson": 200,
+        "zdic/quansongcihandian-044.ndjson": 200,
+        "zdic/quansongcihandian-045.ndjson": 200,
+        "zdic/quansongcihandian-046.ndjson": 200,
+        "zdic/quansongcihandian-047.ndjson": 200,
+        "zdic/quansongcihandian-048.ndjson": 200,
+        "zdic/quansongcihandian-049.ndjson": 200,
+        "zdic/quansongcihandian-050.ndjson": 200,
+        "zdic/quansongcihandian-051.ndjson": 200,
+        "zdic/quansongcihandian-052.ndjson": 200,
+        "zdic/quansongcihandian-053.ndjson": 200,
+        "zdic/quansongcihandian-054.ndjson": 200,
+        "zdic/quansongcihandian-055.ndjson": 200,
+        "zdic/quansongcihandian-056.ndjson": 200,
+        "zdic/_tail-01.ndjson": 77
+      }
+    },
+    {
+      "key": "ciji",
+      "label": "词集",
+      "enabled": true,
+      "count": 19338,
+      "shards": [
+        "ciji/dongpoci-001.ndjson",
+        "ciji/dongtangci-001.ndjson",
+        "ciji/jiaxuanci-001.ndjson",
+        "ciji/liujiciji-001.ndjson",
+        "ciji/liuyici-001.ndjson",
+        "ciji/mingcizong-001.ndjson",
+        "ciji/mingcizong-002.ndjson",
+        "ciji/mingcizong-003.ndjson",
+        "ciji/quanjinyuanci-001.ndjson",
+        "ciji/quanjinyuanci-002.ndjson",
+        "ciji/quanjinyuanci-003.ndjson",
+        "ciji/quanjinyuanci-004.ndjson",
+        "ciji/quanjinyuanci-005.ndjson",
+        "ciji/quanjinyuanci-006.ndjson",
+        "ciji/quanjinyuanci-007.ndjson",
+        "ciji/quanjinyuanci-008.ndjson",
+        "ciji/quanjinyuanci-009.ndjson",
+        "ciji/quanjinyuanci-010.ndjson",
+        "ciji/quanjinyuanci-011.ndjson",
+        "ciji/quanjinyuanci-012.ndjson",
+        "ciji/quanjinyuanci-013.ndjson",
+        "ciji/quanjinyuanci-014.ndjson",
+        "ciji/quanjinyuanci-015.ndjson",
+        "ciji/quanjinyuanci-016.ndjson",
+        "ciji/quanjinyuanci-017.ndjson",
+        "ciji/quanjinyuanci-018.ndjson",
+        "ciji/quanjinyuanci-019.ndjson",
+        "ciji/quanjinyuanci-020.ndjson",
+        "ciji/quanjinyuanci-021.ndjson",
+        "ciji/quanjinyuanci-022.ndjson",
+        "ciji/quanjinyuanci-023.ndjson",
+        "ciji/quanjinyuanci-024.ndjson",
+        "ciji/quanjinyuanci-025.ndjson",
+        "ciji/quanjinyuanci-026.ndjson",
+        "ciji/quanjinyuanci-027.ndjson",
+        "ciji/quanjinyuanci-028.ndjson",
+        "ciji/quanjinyuanci-029.ndjson",
+        "ciji/quanjinyuanci-030.ndjson",
+        "ciji/quanjinyuanci-031.ndjson",
+        "ciji/quanjinyuanci-032.ndjson",
+        "ciji/quanjinyuanci-033.ndjson",
+        "ciji/quanjinyuanci-034.ndjson",
+        "ciji/quanjinyuanci-035.ndjson",
+        "ciji/quantangwudaici-001.ndjson",
+        "ciji/quantangwudaici-002.ndjson",
+        "ciji/quantangwudaici-003.ndjson",
+        "ciji/quantangwudaici-004.ndjson",
+        "ciji/quantangwudaici-005.ndjson",
+        "ciji/quantangwudaici-006.ndjson",
+        "ciji/quantangwudaici-007.ndjson",
+        "ciji/quantangwudaici-008.ndjson",
+        "ciji/quantangwudaici-009.ndjson",
+        "ciji/quantangwudaici-010.ndjson",
+        "ciji/quantangwudaici-011.ndjson",
+        "ciji/quantangwudaici-012.ndjson",
+        "ciji/quantangwudaici-013.ndjson",
+        "ciji/xiaoshanci-001.ndjson",
+        "ciji/yangshenciji-001.ndjson",
+        "ciji/yuanhaowenciji-001.ndjson",
+        "ciji/huajianji-001.ndjson",
+        "ciji/huajianji-002.ndjson",
+        "ciji/zunqianji-001.ndjson",
+        "ciji/dongshanci-001.ndjson",
+        "ciji/xixiangyuefu-001.ndjson",
+        "ciji/shanzhongbaiyunci-001.ndjson",
+        "ciji/yuhuci-001.ndjson",
+        "ciji/qiaoge-001.ndjson",
+        "ciji/houcunzhangduanju-001.ndjson",
+        "ciji/xuxici-001.ndjson",
+        "ciji/_tail-01.ndjson",
+        "ciji/_tail-02.ndjson",
+        "ciji/_tail-03.ndjson",
+        "ciji/_tail-04.ndjson",
+        "ciji/_tail-05.ndjson",
+        "ciji/_tail-06.ndjson",
+        "ciji/_tail-07.ndjson",
+        "ciji/_tail-08.ndjson",
+        "ciji/_tail-09.ndjson",
+        "ciji/_tail-10.ndjson",
+        "ciji/_tail-11.ndjson",
+        "ciji/_tail-12.ndjson",
+        "ciji/_tail-13.ndjson",
+        "ciji/_tail-14.ndjson",
+        "ciji/_tail-15.ndjson",
+        "ciji/_tail-16.ndjson",
+        "ciji/_tail-17.ndjson",
+        "ciji/_tail-18.ndjson",
+        "ciji/_tail-19.ndjson",
+        "ciji/_tail-20.ndjson",
+        "ciji/_tail-21.ndjson",
+        "ciji/_tail-22.ndjson",
+        "ciji/_tail-23.ndjson",
+        "ciji/_tail-24.ndjson",
+        "ciji/_tail-25.ndjson",
+        "ciji/_tail-26.ndjson",
+        "ciji/_tail-27.ndjson",
+        "ciji/_tail-28.ndjson"
+      ],
+      "collections": {
+        "东坡词": 312,
+        "东堂词": 204,
+        "稼轩词": 215,
+        "刘基词集": 211,
+        "六一词": 226,
+        "明词综": 666,
+        "全金元词": 7191,
+        "全唐五代词": 2666,
+        "小山词": 256,
+        "杨慎词集": 364,
+        "元好问词集": 350,
+        "曹组词集": 27,
+        "范成大词集": 84,
+        "断肠词": 24,
+        "梅溪词": 112,
+        "竹斋诗余": 39,
+        "竹屋痴语": 108,
+        "龙洲词": 51,
+        "姜夔词选": 17,
+        "蒲江词": 95,
+        "白石道人歌曲": 41,
+        "漱玉词": 46,
+        "知稼翁词": 15,
+        "平斋词": 43,
+        "无住词": 18,
+        "樵隐词": 42,
+        "酒边词": 177,
+        "片玉词": 154,
+        "坦菴词": 153,
+        "溪堂词": 61,
+        "归愚词": 23,
+        "审斋词": 69,
+        "筠豀乐府": 81,
+        "姑溪词": 87,
+        "丹阳词": 80,
+        "海野词": 104,
+        "逃禅词": 171,
+        "石林词": 100,
+        "淮海詞": 130,
+        "东浦词": 25,
+        "山谷词": 179,
+        "圣求词": 134,
+        "芦川词": 185,
+        "和清真词": 94,
+        "友古词": 176,
+        "柳永词全集": 118,
+        "安陆集": 116,
+        "乐章集": 97,
+        "珠玉词": 119,
+        "李煜词全集": 37,
+        "张翥词全集": 111,
+        "高启词集": 33,
+        "夏完淳词集": 8,
+        "李攀龙词集": 1,
+        "李梦阳词集": 2,
+        "王世贞词集": 1,
+        "陈子龙词集": 31,
+        "花间集": 478,
+        "尊前集": 286,
+        "东山词": 280,
+        "惜香乐府": 322,
+        "山中白云词": 310,
+        "于湖词": 222,
+        "龙川词": 74,
+        "樵歌": 245,
+        "后村长短句": 268,
+        "须溪词": 352,
+        "花外集": 68,
+        "草窗词": 153
+      },
+      "bookAuthors": {
+        "曹组词集": "曹组",
+        "范成大词集": "范成大",
+        "断肠词": "朱淑真",
+        "梅溪词": "史达祖",
+        "竹斋诗余": "黄机",
+        "竹屋痴语": "高观国",
+        "龙洲词": "刘过",
+        "姜夔词选": "姜夔",
+        "蒲江词": "卢祖皋",
+        "白石道人歌曲": "姜夔",
+        "漱玉词": "李清照",
+        "知稼翁词": "黄公度",
+        "平斋词": "洪咨夔",
+        "无住词": "陈与义",
+        "樵隐词": "毛幵",
+        "酒边词": "向子𬤇",
+        "片玉词": "周邦彦",
+        "稼轩词": "辛弃疾",
+        "坦菴词": "赵师使",
+        "溪堂词": "谢逸",
+        "归愚词": "葛立方",
+        "东堂词": "毛滂",
+        "审斋词": "王千秋",
+        "筠豀乐府": "李弥逊",
+        "姑溪词": "李之仪",
+        "丹阳词": "葛胜仲",
+        "海野词": "曾觌",
+        "小山词": "晏几道",
+        "逃禅词": "杨无咎",
+        "石林词": "叶梦得",
+        "淮海詞": "秦观",
+        "东浦词": "韩玉",
+        "山谷词": "黄庭坚",
+        "圣求词": "吕渭老",
+        "芦川词": "张元干",
+        "东坡词": "苏轼",
+        "和清真词": "方千里",
+        "六一词": "欧阳修",
+        "友古词": "蔡伸",
+        "柳永词全集": "柳永",
+        "安陆集": "张先",
+        "乐章集": "柳永",
+        "珠玉词": "晏殊",
+        "李煜词全集": "李煜"
+      },
+      "collectionShards": {
+        "东坡词": [
+          "ciji/dongpoci-001.ndjson"
+        ],
+        "东堂词": [
+          "ciji/dongtangci-001.ndjson"
+        ],
+        "稼轩词": [
+          "ciji/jiaxuanci-001.ndjson"
+        ],
+        "刘基词集": [
+          "ciji/liujiciji-001.ndjson"
+        ],
+        "六一词": [
+          "ciji/liuyici-001.ndjson"
+        ],
+        "明词综": [
+          "ciji/mingcizong-001.ndjson",
+          "ciji/mingcizong-003.ndjson"
+        ],
+        "全金元词": [
+          "ciji/quanjinyuanci-001.ndjson",
+          "ciji/quanjinyuanci-035.ndjson"
+        ],
+        "全唐五代词": [
+          "ciji/quantangwudaici-001.ndjson",
+          "ciji/quantangwudaici-013.ndjson"
+        ],
+        "小山词": [
+          "ciji/xiaoshanci-001.ndjson"
+        ],
+        "杨慎词集": [
+          "ciji/yangshenciji-001.ndjson"
+        ],
+        "元好问词集": [
+          "ciji/yuanhaowenciji-001.ndjson"
+        ],
+        "花间集": [
+          "ciji/huajianji-001.ndjson",
+          "ciji/huajianji-002.ndjson"
+        ],
+        "尊前集": [
+          "ciji/zunqianji-001.ndjson"
+        ],
+        "东山词": [
+          "ciji/dongshanci-001.ndjson"
+        ],
+        "惜香乐府": [
+          "ciji/xixiangyuefu-001.ndjson"
+        ],
+        "山中白云词": [
+          "ciji/shanzhongbaiyunci-001.ndjson"
+        ],
+        "于湖词": [
+          "ciji/yuhuci-001.ndjson"
+        ],
+        "樵歌": [
+          "ciji/qiaoge-001.ndjson"
+        ],
+        "后村长短句": [
+          "ciji/houcunzhangduanju-001.ndjson"
+        ],
+        "须溪词": [
+          "ciji/xuxici-001.ndjson"
+        ],
+        "曹组词集": [
+          "ciji/_tail-05.ndjson"
+        ],
+        "范成大词集": [
+          "ciji/_tail-05.ndjson"
+        ],
+        "断肠词": [
+          "ciji/_tail-05.ndjson"
+        ],
+        "梅溪词": [
+          "ciji/_tail-05.ndjson"
+        ],
+        "竹斋诗余": [
+          "ciji/_tail-06.ndjson"
+        ],
+        "竹屋痴语": [
+          "ciji/_tail-06.ndjson"
+        ],
+        "龙洲词": [
+          "ciji/_tail-07.ndjson"
+        ],
+        "姜夔词选": [
+          "ciji/_tail-07.ndjson"
+        ],
+        "蒲江词": [
+          "ciji/_tail-07.ndjson"
+        ],
+        "白石道人歌曲": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "漱玉词": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "知稼翁词": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "平斋词": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "无住词": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "樵隐词": [
+          "ciji/_tail-08.ndjson"
+        ],
+        "酒边词": [
+          "ciji/_tail-09.ndjson"
+        ],
+        "片玉词": [
+          "ciji/_tail-10.ndjson"
+        ],
+        "坦菴词": [
+          "ciji/_tail-10.ndjson"
+        ],
+        "溪堂词": [
+          "ciji/_tail-11.ndjson"
+        ],
+        "归愚词": [
+          "ciji/_tail-11.ndjson"
+        ],
+        "审斋词": [
+          "ciji/_tail-11.ndjson"
+        ],
+        "筠豀乐府": [
+          "ciji/_tail-12.ndjson"
+        ],
+        "姑溪词": [
+          "ciji/_tail-12.ndjson"
+        ],
+        "丹阳词": [
+          "ciji/_tail-13.ndjson"
+        ],
+        "海野词": [
+          "ciji/_tail-13.ndjson"
+        ],
+        "逃禅词": [
+          "ciji/_tail-14.ndjson"
+        ],
+        "石林词": [
+          "ciji/_tail-14.ndjson"
+        ],
+        "淮海詞": [
+          "ciji/_tail-15.ndjson"
+        ],
+        "东浦词": [
+          "ciji/_tail-16.ndjson"
+        ],
+        "山谷词": [
+          "ciji/_tail-16.ndjson"
+        ],
+        "圣求词": [
+          "ciji/_tail-17.ndjson"
+        ],
+        "芦川词": [
+          "ciji/_tail-17.ndjson"
+        ],
+        "和清真词": [
+          "ciji/_tail-18.ndjson"
+        ],
+        "友古词": [
+          "ciji/_tail-19.ndjson"
+        ],
+        "柳永词全集": [
+          "ciji/_tail-20.ndjson"
+        ],
+        "安陆集": [
+          "ciji/_tail-20.ndjson"
+        ],
+        "乐章集": [
+          "ciji/_tail-21.ndjson"
+        ],
+        "珠玉词": [
+          "ciji/_tail-21.ndjson"
+        ],
+        "李煜词全集": [
+          "ciji/_tail-22.ndjson"
+        ],
+        "张翥词全集": [
+          "ciji/_tail-22.ndjson"
+        ],
+        "高启词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "夏完淳词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "李攀龙词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "李梦阳词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "王世贞词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "陈子龙词集": [
+          "ciji/_tail-23.ndjson"
+        ],
+        "龙川词": [
+          "ciji/_tail-25.ndjson"
+        ],
+        "花外集": [
+          "ciji/_tail-27.ndjson"
+        ],
+        "草窗词": [
+          "ciji/_tail-27.ndjson"
+        ]
+      },
+      "shardCounts": {
+        "ciji/dongpoci-001.ndjson": 200,
+        "ciji/dongtangci-001.ndjson": 200,
+        "ciji/jiaxuanci-001.ndjson": 200,
+        "ciji/liujiciji-001.ndjson": 200,
+        "ciji/liuyici-001.ndjson": 200,
+        "ciji/mingcizong-001.ndjson": 200,
+        "ciji/mingcizong-002.ndjson": 200,
+        "ciji/mingcizong-003.ndjson": 200,
+        "ciji/quanjinyuanci-001.ndjson": 200,
+        "ciji/quanjinyuanci-002.ndjson": 200,
+        "ciji/quanjinyuanci-003.ndjson": 200,
+        "ciji/quanjinyuanci-004.ndjson": 200,
+        "ciji/quanjinyuanci-005.ndjson": 200,
+        "ciji/quanjinyuanci-006.ndjson": 200,
+        "ciji/quanjinyuanci-007.ndjson": 200,
+        "ciji/quanjinyuanci-008.ndjson": 200,
+        "ciji/quanjinyuanci-009.ndjson": 200,
+        "ciji/quanjinyuanci-010.ndjson": 200,
+        "ciji/quanjinyuanci-011.ndjson": 200,
+        "ciji/quanjinyuanci-012.ndjson": 200,
+        "ciji/quanjinyuanci-013.ndjson": 200,
+        "ciji/quanjinyuanci-014.ndjson": 200,
+        "ciji/quanjinyuanci-015.ndjson": 200,
+        "ciji/quanjinyuanci-016.ndjson": 200,
+        "ciji/quanjinyuanci-017.ndjson": 200,
+        "ciji/quanjinyuanci-018.ndjson": 200,
+        "ciji/quanjinyuanci-019.ndjson": 200,
+        "ciji/quanjinyuanci-020.ndjson": 200,
+        "ciji/quanjinyuanci-021.ndjson": 200,
+        "ciji/quanjinyuanci-022.ndjson": 200,
+        "ciji/quanjinyuanci-023.ndjson": 200,
+        "ciji/quanjinyuanci-024.ndjson": 200,
+        "ciji/quanjinyuanci-025.ndjson": 200,
+        "ciji/quanjinyuanci-026.ndjson": 200,
+        "ciji/quanjinyuanci-027.ndjson": 200,
+        "ciji/quanjinyuanci-028.ndjson": 200,
+        "ciji/quanjinyuanci-029.ndjson": 200,
+        "ciji/quanjinyuanci-030.ndjson": 200,
+        "ciji/quanjinyuanci-031.ndjson": 200,
+        "ciji/quanjinyuanci-032.ndjson": 200,
+        "ciji/quanjinyuanci-033.ndjson": 200,
+        "ciji/quanjinyuanci-034.ndjson": 200,
+        "ciji/quanjinyuanci-035.ndjson": 200,
+        "ciji/quantangwudaici-001.ndjson": 200,
+        "ciji/quantangwudaici-002.ndjson": 200,
+        "ciji/quantangwudaici-003.ndjson": 200,
+        "ciji/quantangwudaici-004.ndjson": 200,
+        "ciji/quantangwudaici-005.ndjson": 200,
+        "ciji/quantangwudaici-006.ndjson": 200,
+        "ciji/quantangwudaici-007.ndjson": 200,
+        "ciji/quantangwudaici-008.ndjson": 200,
+        "ciji/quantangwudaici-009.ndjson": 200,
+        "ciji/quantangwudaici-010.ndjson": 200,
+        "ciji/quantangwudaici-011.ndjson": 200,
+        "ciji/quantangwudaici-012.ndjson": 200,
+        "ciji/quantangwudaici-013.ndjson": 200,
+        "ciji/xiaoshanci-001.ndjson": 200,
+        "ciji/yangshenciji-001.ndjson": 200,
+        "ciji/yuanhaowenciji-001.ndjson": 200,
+        "ciji/huajianji-001.ndjson": 200,
+        "ciji/huajianji-002.ndjson": 200,
+        "ciji/zunqianji-001.ndjson": 200,
+        "ciji/dongshanci-001.ndjson": 200,
+        "ciji/xixiangyuefu-001.ndjson": 200,
+        "ciji/shanzhongbaiyunci-001.ndjson": 200,
+        "ciji/yuhuci-001.ndjson": 200,
+        "ciji/qiaoge-001.ndjson": 200,
+        "ciji/houcunzhangduanju-001.ndjson": 200,
+        "ciji/xuxici-001.ndjson": 200,
+        "ciji/_tail-01.ndjson": 200,
+        "ciji/_tail-02.ndjson": 200,
+        "ciji/_tail-03.ndjson": 200,
+        "ciji/_tail-04.ndjson": 200,
+        "ciji/_tail-05.ndjson": 200,
+        "ciji/_tail-06.ndjson": 200,
+        "ciji/_tail-07.ndjson": 200,
+        "ciji/_tail-08.ndjson": 200,
+        "ciji/_tail-09.ndjson": 200,
+        "ciji/_tail-10.ndjson": 200,
+        "ciji/_tail-11.ndjson": 200,
+        "ciji/_tail-12.ndjson": 200,
+        "ciji/_tail-13.ndjson": 200,
+        "ciji/_tail-14.ndjson": 200,
+        "ciji/_tail-15.ndjson": 200,
+        "ciji/_tail-16.ndjson": 200,
+        "ciji/_tail-17.ndjson": 200,
+        "ciji/_tail-18.ndjson": 200,
+        "ciji/_tail-19.ndjson": 200,
+        "ciji/_tail-20.ndjson": 200,
+        "ciji/_tail-21.ndjson": 200,
+        "ciji/_tail-22.ndjson": 200,
+        "ciji/_tail-23.ndjson": 200,
+        "ciji/_tail-24.ndjson": 200,
+        "ciji/_tail-25.ndjson": 200,
+        "ciji/_tail-26.ndjson": 200,
+        "ciji/_tail-27.ndjson": 200,
+        "ciji/_tail-28.ndjson": 138
+      }
+    },
+    {
+      "key": "songmingjiaci",
+      "label": "宋名家词",
+      "enabled": true,
+      "count": 1671,
+      "shards": [
+        "songmingjiaci/dongpoci-001.ndjson",
+        "songmingjiaci/dongpoci-002.ndjson",
+        "songmingjiaci/shanguci-001.ndjson",
+        "songmingjiaci/zhuyuci-001.ndjson",
+        "songmingjiaci/liuyici-001.ndjson",
+        "songmingjiaci/dongtangci-001.ndjson",
+        "songmingjiaci/fangwengci-001.ndjson",
+        "songmingjiaci/jiaxuanci-001.ndjson",
+        "songmingjiaci/jiaxuanci-002.ndjson",
+        "songmingjiaci/yuezhangji-001.ndjson"
+      ],
+      "collections": {
+        "东坡词": 329,
+        "山谷词": 181,
+        "珠玉词": 131,
+        "六一词": 123,
+        "东堂词": 200,
+        "放翁词": 131,
+        "稼轩词": 384,
+        "乐章集": 192
+      },
+      "collectionShards": {
+        "东坡词": [
+          "songmingjiaci/dongpoci-001.ndjson",
+          "songmingjiaci/dongpoci-002.ndjson"
+        ],
+        "山谷词": [
+          "songmingjiaci/shanguci-001.ndjson"
+        ],
+        "珠玉词": [
+          "songmingjiaci/zhuyuci-001.ndjson"
+        ],
+        "六一词": [
+          "songmingjiaci/liuyici-001.ndjson"
+        ],
+        "东堂词": [
+          "songmingjiaci/dongtangci-001.ndjson"
+        ],
+        "放翁词": [
+          "songmingjiaci/fangwengci-001.ndjson"
+        ],
+        "稼轩词": [
+          "songmingjiaci/jiaxuanci-001.ndjson",
+          "songmingjiaci/jiaxuanci-002.ndjson"
+        ],
+        "乐章集": [
+          "songmingjiaci/yuezhangji-001.ndjson"
+        ]
+      },
+      "shardCounts": {
+        "songmingjiaci/dongpoci-001.ndjson": 200,
+        "songmingjiaci/dongpoci-002.ndjson": 129,
+        "songmingjiaci/shanguci-001.ndjson": 181,
+        "songmingjiaci/zhuyuci-001.ndjson": 131,
+        "songmingjiaci/liuyici-001.ndjson": 123,
+        "songmingjiaci/dongtangci-001.ndjson": 200,
+        "songmingjiaci/fangwengci-001.ndjson": 131,
+        "songmingjiaci/jiaxuanci-001.ndjson": 200,
+        "songmingjiaci/jiaxuanci-002.ndjson": 184,
+        "songmingjiaci/yuezhangji-001.ndjson": 192
+      }
+    },
+    {
+      "key": "guwendao",
+      "label": "古文岛",
+      "enabled": true,
+      "count": 250,
+      "shards": [
+        "guwendao/xianqinshiwen-001.ndjson",
+        "guwendao/_tail-01.ndjson"
+      ],
+      "collections": {
+        "先秦诗文": 250
+      },
+      "collectionShards": {
+        "先秦诗文": [
+          "guwendao/xianqinshiwen-001.ndjson"
+        ]
+      }
+    },
+    {
+      "key": "shiji",
+      "label": "诗集",
+      "enabled": true,
+      "count": 59599,
+      "shards": [
+        "shiji/baijuyishiquanji-001.ndjson",
+        "shiji/baijuyishiquanji-002.ndjson",
+        "shiji/baijuyishiquanji-003.ndjson",
+        "shiji/cencanji-001.ndjson",
+        "shiji/chengzhaiji-001.ndjson",
+        "shiji/chengzhaiji-002.ndjson",
+        "shiji/chengzhaiji-003.ndjson",
+        "shiji/chengzhaiji-004.ndjson",
+        "shiji/chengzhaiji-005.ndjson",
+        "shiji/chengzhaiji-006.ndjson",
+        "shiji/chengzhaiji-007.ndjson",
+        "shiji/chengzhaiji-008.ndjson",
+        "shiji/chengzhaiji-009.ndjson",
+        "shiji/chengzhaiji-010.ndjson",
+        "shiji/chengzhaiji-011.ndjson",
+        "shiji/chengzhaiji-012.ndjson",
+        "shiji/chengzhaiji-013.ndjson",
+        "shiji/chengzhaiji-014.ndjson",
+        "shiji/chengzhaiji-015.ndjson",
+        "shiji/chengzhaiji-016.ndjson",
+        "shiji/chengzhaiji-017.ndjson",
+        "shiji/chengzhaiji-018.ndjson",
+        "shiji/chengzhaiji-019.ndjson",
+        "shiji/chengzhaiji-020.ndjson",
+        "shiji/chengzhaiji-021.ndjson",
+        "shiji/ciqulidaizhujia-001.ndjson",
+        "shiji/ciqulidaizhujia-002.ndjson",
+        "shiji/ciqulidaizhujia-003.ndjson",
+        "shiji/ciqulidaizhujia-004.ndjson",
+        "shiji/dufushiquanji-001.ndjson",
+        "shiji/dufushiquanji-002.ndjson",
+        "shiji/dufushiquanji-003.ndjson",
+        "shiji/gaoqishiji-001.ndjson",
+        "shiji/gaoqishiji-002.ndjson",
+        "shiji/gaoqishiji-003.ndjson",
+        "shiji/gaoqishiji-004.ndjson",
+        "shiji/gushiyuan-001.ndjson",
+        "shiji/gushiyuan-002.ndjson",
+        "shiji/guyaoyan-001.ndjson",
+        "shiji/guyaoyan-002.ndjson",
+        "shiji/guyaoyan-003.ndjson",
+        "shiji/guyaoyan-004.ndjson",
+        "shiji/guyaoyan-005.ndjson",
+        "shiji/guyaoyan-006.ndjson",
+        "shiji/guyaoyan-007.ndjson",
+        "shiji/guyaoyan-008.ndjson",
+        "shiji/guyaoyan-009.ndjson",
+        "shiji/guyaoyan-010.ndjson",
+        "shiji/guyaoyan-011.ndjson",
+        "shiji/guyaoyan-012.ndjson",
+        "shiji/guyaoyan-013.ndjson",
+        "shiji/guyaoyan-014.ndjson",
+        "shiji/guyaoyan-015.ndjson",
+        "shiji/guyaoyan-016.ndjson",
+        "shiji/hejingmingshiji-001.ndjson",
+        "shiji/jianzhaiji-001.ndjson",
+        "shiji/jianzhaiji-002.ndjson",
+        "shiji/jianzhaiji-003.ndjson",
+        "shiji/libaishiquanji-001.ndjson",
+        "shiji/libaishiquanji-002.ndjson",
+        "shiji/libaishiquanji-003.ndjson",
+        "shiji/libaishiquanji-004.ndjson",
+        "shiji/libaishiquanji-005.ndjson",
+        "shiji/limengyangshiji-001.ndjson",
+        "shiji/linchuanji-001.ndjson",
+        "shiji/linchuanji-002.ndjson",
+        "shiji/linchuanji-003.ndjson",
+        "shiji/linchuanji-004.ndjson",
+        "shiji/linchuanji-005.ndjson",
+        "shiji/linchuanji-006.ndjson",
+        "shiji/linchuanji-007.ndjson",
+        "shiji/linchuanji-008.ndjson",
+        "shiji/lipanlongshiji-001.ndjson",
+        "shiji/litaibaiquanjisanshiliujuan-001.ndjson",
+        "shiji/litaibaiquanjisanshiliujuan-002.ndjson",
+        "shiji/litaibaiquanjisanshiliujuan-003.ndjson",
+        "shiji/litaibaiquanjisanshiliujuan-004.ndjson",
+        "shiji/liujishiji-001.ndjson",
+        "shiji/liujishiji-002.ndjson",
+        "shiji/liujishiji-003.ndjson",
+        "shiji/liujishiji-004.ndjson",
+        "shiji/liujishiji-005.ndjson",
+        "shiji/liujishiji-006.ndjson",
+        "shiji/liuyinshiciji-001.ndjson",
+        "shiji/liuyinshiciji-002.ndjson",
+        "shiji/liuyinshiciji-003.ndjson",
+        "shiji/liuyinshiciji-004.ndjson",
+        "shiji/liyishanshiji-001.ndjson",
+        "shiji/liyishanshiji-002.ndjson",
+        "shiji/liyishanshiji-003.ndjson",
+        "shiji/luyoushiquanji-001.ndjson",
+        "shiji/luyoushiquanji-002.ndjson",
+        "shiji/luyoushiquanji-003.ndjson",
+        "shiji/luyoushiquanji-004.ndjson",
+        "shiji/luyoushiquanji-005.ndjson",
+        "shiji/luyoushiquanji-006.ndjson",
+        "shiji/luyoushiquanji-007.ndjson",
+        "shiji/luyoushiquanji-008.ndjson",
+        "shiji/luyoushiquanji-009.ndjson",
+        "shiji/luyoushiquanji-010.ndjson",
+        "shiji/luyoushiquanji-011.ndjson",
+        "shiji/luyoushiquanji-012.ndjson",
+        "shiji/luyoushiquanji-013.ndjson",
+        "shiji/luyoushiquanji-014.ndjson",
+        "shiji/luyoushiquanji-015.ndjson",
+        "shiji/luyoushiquanji-016.ndjson",
+        "shiji/luyoushiquanji-017.ndjson",
+        "shiji/luyoushiquanji-018.ndjson",
+        "shiji/luyoushiquanji-019.ndjson",
+        "shiji/luyoushiquanji-020.ndjson",
+        "shiji/luyoushiquanji-021.ndjson",
+        "shiji/luyoushiquanji-022.ndjson",
+        "shiji/luyoushiquanji-023.ndjson",
+        "shiji/luyoushiquanji-024.ndjson",
+        "shiji/luyoushiquanji-025.ndjson",
+        "shiji/luyoushiquanji-026.ndjson",
+        "shiji/luyoushiquanji-027.ndjson",
+        "shiji/luyoushiquanji-028.ndjson",
+        "shiji/luyoushiquanji-029.ndjson",
+        "shiji/luyoushiquanji-030.ndjson",
+        "shiji/luyoushiquanji-031.ndjson",
+        "shiji/luyoushiquanji-032.ndjson",
+        "shiji/luyoushiquanji-033.ndjson",
+        "shiji/luyoushiquanji-034.ndjson",
+        "shiji/luyoushiquanji-035.ndjson",
+        "shiji/luyoushiquanji-036.ndjson",
+        "shiji/luyoushiquanji-037.ndjson",
+        "shiji/luyoushiquanji-038.ndjson",
+        "shiji/luyoushiquanji-039.ndjson",
+        "shiji/luyoushiquanji-040.ndjson",
+        "shiji/luyoushiquanji-041.ndjson",
+        "shiji/luyoushiquanji-042.ndjson",
+        "shiji/luyoushiquanji-043.ndjson",
+        "shiji/luyoushiquanji-044.ndjson",
+        "shiji/luyoushiquanji-045.ndjson",
+        "shiji/mengjiaoji-001.ndjson",
+        "shiji/mengjiaoji-002.ndjson",
+        "shiji/mengjiaoji-003.ndjson",
+        "shiji/mingshibiecaiji-001.ndjson",
+        "shiji/mingshibiecaiji-002.ndjson",
+        "shiji/mingshibiecaiji-003.ndjson",
+        "shiji/mingshibiecaiji-004.ndjson",
+        "shiji/quanhanshi-001.ndjson",
+        "shiji/quanhanshi-002.ndjson",
+        "shiji/shangushiji-001.ndjson",
+        "shiji/shangushiji-002.ndjson",
+        "shiji/shangushiji-003.ndjson",
+        "shiji/shangushiji-004.ndjson",
+        "shiji/shangushiji-005.ndjson",
+        "shiji/shangushiji-006.ndjson",
+        "shiji/shangushiji-007.ndjson",
+        "shiji/shangushiji-008.ndjson",
+        "shiji/shangushiji-009.ndjson",
+        "shiji/shangushiji-010.ndjson",
+        "shiji/shibajiashichao-001.ndjson",
+        "shiji/shibajiashichao-002.ndjson",
+        "shiji/shibajiashichao-003.ndjson",
+        "shiji/shibajiashichao-004.ndjson",
+        "shiji/shihushiji-001.ndjson",
+        "shiji/shihushiji-002.ndjson",
+        "shiji/shihushiji-003.ndjson",
+        "shiji/shihushiji-004.ndjson",
+        "shiji/shihushiji-005.ndjson",
+        "shiji/shihushiji-006.ndjson",
+        "shiji/shihushiji-007.ndjson",
+        "shiji/shihushiji-008.ndjson",
+        "shiji/shihushiji-009.ndjson",
+        "shiji/shilidaizhujia-001.ndjson",
+        "shiji/shilidaizhujia-002.ndjson",
+        "shiji/shilidaizhujia-003.ndjson",
+        "shiji/shilidaizhujia-004.ndjson",
+        "shiji/shilidaizhujia-005.ndjson",
+        "shiji/shilidaizhujia-006.ndjson",
+        "shiji/shilidaizhujia-007.ndjson",
+        "shiji/shilidaizhujia-008.ndjson",
+        "shiji/shilidaizhujia-009.ndjson",
+        "shiji/shilidaizhujia-010.ndjson",
+        "shiji/shilidaizhujia-011.ndjson",
+        "shiji/shilidaizhujia-012.ndjson",
+        "shiji/shilidaizhujia-013.ndjson",
+        "shiji/sudongpoquanji-001.ndjson",
+        "shiji/sudongpoquanji-002.ndjson",
+        "shiji/sudongpoquanji-003.ndjson",
+        "shiji/sudongpoquanji-004.ndjson",
+        "shiji/sudongpoquanji-005.ndjson",
+        "shiji/sudongpoquanji-006.ndjson",
+        "shiji/sudongpoquanji-007.ndjson",
+        "shiji/sudongpoquanji-008.ndjson",
+        "shiji/sudongpoquanji-009.ndjson",
+        "shiji/sudongpoquanji-010.ndjson",
+        "shiji/sudongpoquanji-011.ndjson",
+        "shiji/sudongpoquanji-012.ndjson",
+        "shiji/sudongpoquanji-013.ndjson",
+        "shiji/sudongpoquanji-014.ndjson",
+        "shiji/sudongpoquanji-015.ndjson",
+        "shiji/sudongpoquanji-016.ndjson",
+        "shiji/sudongpoquanji-017.ndjson",
+        "shiji/sudongpoquanji-018.ndjson",
+        "shiji/sudongpoquanji-019.ndjson",
+        "shiji/sudongpoquanji-020.ndjson",
+        "shiji/sudongpoquanji-021.ndjson",
+        "shiji/sudongpoquanji-022.ndjson",
+        "shiji/sudongpoquanji-023.ndjson",
+        "shiji/sudongpoquanji-024.ndjson",
+        "shiji/tangyinshiji-001.ndjson",
+        "shiji/wangmianshiwenji-001.ndjson",
+        "shiji/wangmianshiwenji-002.ndjson",
+        "shiji/wangmianshiwenji-003.ndjson",
+        "shiji/wangyouchengjijianzhu-001.ndjson",
+        "shiji/wangyouchengjijianzhu-002.ndjson",
+        "shiji/wanyueci-001.ndjson",
+        "shiji/wanyueci-002.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-001.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-002.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-003.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-004.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-005.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-006.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-007.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-008.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-009.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-010.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-011.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-012.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-013.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-014.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-015.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-016.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-017.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-018.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-019.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-020.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-021.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-022.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-023.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-024.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-025.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-026.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-027.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-028.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-029.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-030.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-031.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-032.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-033.ndjson",
+        "shiji/xianqinhanweijinnanbeichaoshi-034.ndjson",
+        "shiji/xiezhenshiji-001.ndjson",
+        "shiji/xuweishiji-001.ndjson",
+        "shiji/yangjishixuanji-001.ndjson",
+        "shiji/yangshenshixuanji-001.ndjson",
+        "shiji/yangshenshixuanji-002.ndjson",
+        "shiji/yangshenshixuanji-003.ndjson",
+        "shiji/yangshenshixuanji-004.ndjson",
+        "shiji/yangshenshixuanji-005.ndjson",
+        "shiji/yuanhaowenshiji-001.ndjson",
+        "shiji/yuanhaowenshiji-002.ndjson",
+        "shiji/yuanhaowenshiji-003.ndjson",
+        "shiji/yuanhaowenshiji-004.ndjson",
+        "shiji/yuanhaowenshiji-005.ndjson",
+        "shiji/yuanhaowenshiji-006.ndjson",
+        "shiji/yuanzongdaoshiji-001.ndjson",
+        "shiji/yuefushiji-001.ndjson",
+        "shiji/yuefushiji-002.ndjson",
+        "shiji/yuefushiji-003.ndjson",
+        "shiji/yuefushiji-004.ndjson",
+        "shiji/yuefushiji-005.ndjson",
+        "shiji/yuefushiji-006.ndjson",
+        "shiji/yuefushiji-007.ndjson",
+        "shiji/yuefushiji-008.ndjson",
+        "shiji/yuefushiji-009.ndjson",
+        "shiji/yuefushiji-010.ndjson",
+        "shiji/yuefushiji-011.ndjson",
+        "shiji/yuefushiji-012.ndjson",
+        "shiji/yuefushiji-013.ndjson",
+        "shiji/yuefushiji-014.ndjson",
+        "shiji/yuefushiji-015.ndjson",
+        "shiji/yuefushiji-016.ndjson",
+        "shiji/yuefushiji-017.ndjson",
+        "shiji/yuefushiji-018.ndjson",
+        "shiji/yutaixinyong-001.ndjson",
+        "shiji/yutaixinyong-002.ndjson",
+        "shiji/yutaixinyong-003.ndjson",
+        "shiji/zhangyushixuanji-001.ndjson",
+        "shiji/zhangzhushiquanji-001.ndjson",
+        "shiji/zhangzhushiquanji-002.ndjson",
+        "shiji/_tail-01.ndjson",
+        "shiji/_tail-02.ndjson",
+        "shiji/_tail-03.ndjson",
+        "shiji/_tail-04.ndjson",
+        "shiji/_tail-05.ndjson",
+        "shiji/_tail-06.ndjson",
+        "shiji/_tail-07.ndjson",
+        "shiji/_tail-08.ndjson",
+        "shiji/_tail-09.ndjson",
+        "shiji/_tail-10.ndjson",
+        "shiji/_tail-11.ndjson",
+        "shiji/_tail-12.ndjson",
+        "shiji/_tail-13.ndjson",
+        "shiji/_tail-14.ndjson",
+        "shiji/_tail-15.ndjson",
+        "shiji/_tail-16.ndjson",
+        "shiji/_tail-17.ndjson",
+        "shiji/_tail-18.ndjson",
+        "shiji/_tail-19.ndjson",
+        "shiji/_tail-20.ndjson",
+        "shiji/_tail-21.ndjson",
+        "shiji/_tail-22.ndjson",
+        "shiji/_tail-23.ndjson",
+        "shiji/_tail-24.ndjson",
+        "shiji/_tail-25.ndjson",
+        "shiji/_tail-26.ndjson",
+        "shiji/_tail-27.ndjson",
+        "shiji/_tail-28.ndjson"
+      ],
+      "collections": {
+        "白居易诗全集": 538,
+        "岑参集": 162,
+        "诚斋集": 4284,
+        "词曲(历代诸家)": 641,
+        "杜甫诗全集": 518,
+        "高启诗集": 833,
+        "古诗源": 402,
+        "古谣谚": 3013,
+        "何景明诗集": 233,
+        "简斋集": 644,
+        "李白诗全集": 998,
+        "李梦阳诗集": 273,
+        "临川集": 1736,
+        "李攀龙诗集": 280,
+        "李太白全集三十六卷": 791,
+        "刘基诗集": 1298,
+        "刘因诗词集": 869,
+        "李义山诗集": 516,
+        "陆游诗全集": 8752,
+        "孟郊集": 574,
+        "明诗别裁集": 960,
+        "全汉诗": 578,
+        "山谷诗集": 2196,
+        "十八家诗抄": 597,
+        "石湖诗集": 1946,
+        "诗 (历代诸家)": 2445,
+        "蘇東坡全集": 4618,
+        "唐寅诗集": 295,
+        "王冕诗文集": 714,
+        "王右丞集笺注": 439,
+        "婉约词": 487,
+        "先秦汉魏晋南北朝诗": 6790,
+        "谢榛诗集": 274,
+        "徐渭诗集": 276,
+        "杨基诗选集": 319,
+        "杨慎诗选集": 1039,
+        "元好问诗集": 1289,
+        "袁宗道诗集": 233,
+        "乐府诗集": 3704,
+        "玉台新咏": 685,
+        "张羽诗选集": 341,
+        "张翥诗全集": 564,
+        "阮籍诗全集": 99,
+        "谢朓全集": 186,
+        "谢灵运诗全集": 87,
+        "陶渊明诗全集": 169,
+        "陶渊明集": 119,
+        "徐贲诗选集": 143,
+        "夏完淳诗集": 58,
+        "李东阳诗集": 103,
+        "王世贞诗集": 157,
+        "袁中道诗集": 87,
+        "袁宏道诗集": 127,
+        "谭元春诗集": 9,
+        "钟惺诗集": 41,
+        "陈子龙诗集": 70
+      },
+      "bookAuthors": {
+        "乐府诗集": "郭茂倩",
+        "古诗源": "沈德潜",
+        "全汉诗": "丁福保",
+        "阮籍诗全集": "阮籍",
+        "先秦汉魏晋南北朝诗": "",
+        "古谣谚": "杜文澜",
+        "谢朓全集": "谢朓",
+        "陆游诗全集": "陆游",
+        "谢灵运诗全集": "谢灵运",
+        "陶渊明诗全集": "陶渊明",
+        "孟郊集": "孟郊",
+        "李义山诗集": "李商隐",
+        "白居易诗全集": "白居易",
+        "杜甫诗全集": "杜甫",
+        "李白诗全集": "李白",
+        "岑参集": "岑参",
+        "陶渊明集": "陶渊明",
+        "玉台新咏": "徐陵",
+        "王右丞集笺注": "王维",
+        "李太白全集三十六卷": "李白",
+        "蘇東坡全集": "苏轼",
+        "婉约词": ""
+      },
+      "collectionShards": {
+        "白居易诗全集": [
+          "shiji/baijuyishiquanji-001.ndjson",
+          "shiji/baijuyishiquanji-003.ndjson"
+        ],
+        "岑参集": [
+          "shiji/cencanji-001.ndjson"
+        ],
+        "诚斋集": [
+          "shiji/chengzhaiji-001.ndjson",
+          "shiji/chengzhaiji-021.ndjson"
+        ],
+        "词曲(历代诸家)": [
+          "shiji/ciqulidaizhujia-001.ndjson",
+          "shiji/ciqulidaizhujia-004.ndjson"
+        ],
+        "杜甫诗全集": [
+          "shiji/dufushiquanji-001.ndjson",
+          "shiji/dufushiquanji-003.ndjson"
+        ],
+        "高启诗集": [
+          "shiji/gaoqishiji-001.ndjson",
+          "shiji/gaoqishiji-004.ndjson"
+        ],
+        "古诗源": [
+          "shiji/gushiyuan-001.ndjson",
+          "shiji/gushiyuan-002.ndjson"
+        ],
+        "古谣谚": [
+          "shiji/guyaoyan-001.ndjson",
+          "shiji/guyaoyan-016.ndjson"
+        ],
+        "何景明诗集": [
+          "shiji/hejingmingshiji-001.ndjson"
+        ],
+        "简斋集": [
+          "shiji/jianzhaiji-001.ndjson",
+          "shiji/jianzhaiji-003.ndjson"
+        ],
+        "李白诗全集": [
+          "shiji/libaishiquanji-001.ndjson",
+          "shiji/libaishiquanji-005.ndjson"
+        ],
+        "李梦阳诗集": [
+          "shiji/limengyangshiji-001.ndjson"
+        ],
+        "临川集": [
+          "shiji/linchuanji-001.ndjson",
+          "shiji/linchuanji-008.ndjson"
+        ],
+        "李攀龙诗集": [
+          "shiji/lipanlongshiji-001.ndjson"
+        ],
+        "李太白全集三十六卷": [
+          "shiji/litaibaiquanjisanshiliujuan-001.ndjson",
+          "shiji/litaibaiquanjisanshiliujuan-004.ndjson"
+        ],
+        "刘基诗集": [
+          "shiji/liujishiji-001.ndjson",
+          "shiji/liujishiji-006.ndjson"
+        ],
+        "刘因诗词集": [
+          "shiji/liuyinshiciji-001.ndjson",
+          "shiji/liuyinshiciji-004.ndjson"
+        ],
+        "李义山诗集": [
+          "shiji/liyishanshiji-001.ndjson",
+          "shiji/liyishanshiji-003.ndjson"
+        ],
+        "陆游诗全集": [
+          "shiji/luyoushiquanji-001.ndjson",
+          "shiji/luyoushiquanji-045.ndjson"
+        ],
+        "孟郊集": [
+          "shiji/mengjiaoji-001.ndjson",
+          "shiji/mengjiaoji-003.ndjson"
+        ],
+        "明诗别裁集": [
+          "shiji/mingshibiecaiji-001.ndjson",
+          "shiji/mingshibiecaiji-004.ndjson"
+        ],
+        "全汉诗": [
+          "shiji/quanhanshi-001.ndjson",
+          "shiji/quanhanshi-002.ndjson"
+        ],
+        "山谷诗集": [
+          "shiji/shangushiji-001.ndjson",
+          "shiji/shangushiji-010.ndjson"
+        ],
+        "十八家诗抄": [
+          "shiji/shibajiashichao-001.ndjson",
+          "shiji/shibajiashichao-004.ndjson"
+        ],
+        "石湖诗集": [
+          "shiji/shihushiji-001.ndjson",
+          "shiji/shihushiji-009.ndjson"
+        ],
+        "诗 (历代诸家)": [
+          "shiji/shilidaizhujia-001.ndjson",
+          "shiji/shilidaizhujia-013.ndjson"
+        ],
+        "蘇東坡全集": [
+          "shiji/sudongpoquanji-001.ndjson",
+          "shiji/sudongpoquanji-024.ndjson"
+        ],
+        "唐寅诗集": [
+          "shiji/tangyinshiji-001.ndjson"
+        ],
+        "王冕诗文集": [
+          "shiji/wangmianshiwenji-001.ndjson",
+          "shiji/wangmianshiwenji-003.ndjson"
+        ],
+        "王右丞集笺注": [
+          "shiji/wangyouchengjijianzhu-001.ndjson",
+          "shiji/wangyouchengjijianzhu-002.ndjson"
+        ],
+        "婉约词": [
+          "shiji/wanyueci-001.ndjson",
+          "shiji/wanyueci-002.ndjson"
+        ],
+        "先秦汉魏晋南北朝诗": [
+          "shiji/xianqinhanweijinnanbeichaoshi-001.ndjson",
+          "shiji/xianqinhanweijinnanbeichaoshi-034.ndjson"
+        ],
+        "谢榛诗集": [
+          "shiji/xiezhenshiji-001.ndjson"
+        ],
+        "徐渭诗集": [
+          "shiji/xuweishiji-001.ndjson"
+        ],
+        "杨基诗选集": [
+          "shiji/yangjishixuanji-001.ndjson"
+        ],
+        "杨慎诗选集": [
+          "shiji/yangshenshixuanji-001.ndjson",
+          "shiji/yangshenshixuanji-005.ndjson"
+        ],
+        "元好问诗集": [
+          "shiji/yuanhaowenshiji-001.ndjson",
+          "shiji/yuanhaowenshiji-006.ndjson"
+        ],
+        "袁宗道诗集": [
+          "shiji/yuanzongdaoshiji-001.ndjson"
+        ],
+        "乐府诗集": [
+          "shiji/yuefushiji-001.ndjson",
+          "shiji/yuefushiji-018.ndjson"
+        ],
+        "玉台新咏": [
+          "shiji/yutaixinyong-001.ndjson",
+          "shiji/yutaixinyong-003.ndjson"
+        ],
+        "张羽诗选集": [
+          "shiji/zhangyushixuanji-001.ndjson"
+        ],
+        "张翥诗全集": [
+          "shiji/zhangzhushiquanji-001.ndjson",
+          "shiji/zhangzhushiquanji-002.ndjson"
+        ],
+        "阮籍诗全集": [
+          "shiji/_tail-20.ndjson"
+        ],
+        "谢朓全集": [
+          "shiji/_tail-21.ndjson"
+        ],
+        "谢灵运诗全集": [
+          "shiji/_tail-21.ndjson"
+        ],
+        "陶渊明诗全集": [
+          "shiji/_tail-22.ndjson"
+        ],
+        "陶渊明集": [
+          "shiji/_tail-24.ndjson"
+        ],
+        "徐贲诗选集": [
+          "shiji/_tail-24.ndjson"
+        ],
+        "夏完淳诗集": [
+          "shiji/_tail-25.ndjson"
+        ],
+        "李东阳诗集": [
+          "shiji/_tail-25.ndjson"
+        ],
+        "王世贞诗集": [
+          "shiji/_tail-26.ndjson"
+        ],
+        "袁中道诗集": [
+          "shiji/_tail-26.ndjson"
+        ],
+        "袁宏道诗集": [
+          "shiji/_tail-27.ndjson"
+        ],
+        "谭元春诗集": [
+          "shiji/_tail-28.ndjson"
+        ],
+        "钟惺诗集": [
+          "shiji/_tail-28.ndjson"
+        ],
+        "陈子龙诗集": [
+          "shiji/_tail-28.ndjson"
+        ]
+      },
+      "shardCounts": {
+        "shiji/baijuyishiquanji-001.ndjson": 197,
+        "shiji/baijuyishiquanji-002.ndjson": 194,
+        "shiji/baijuyishiquanji-003.ndjson": 147,
+        "shiji/cencanji-001.ndjson": 162,
+        "shiji/chengzhaiji-001.ndjson": 200,
+        "shiji/chengzhaiji-002.ndjson": 200,
+        "shiji/chengzhaiji-003.ndjson": 200,
+        "shiji/chengzhaiji-004.ndjson": 200,
+        "shiji/chengzhaiji-005.ndjson": 200,
+        "shiji/chengzhaiji-006.ndjson": 200,
+        "shiji/chengzhaiji-007.ndjson": 200,
+        "shiji/chengzhaiji-008.ndjson": 200,
+        "shiji/chengzhaiji-009.ndjson": 200,
+        "shiji/chengzhaiji-010.ndjson": 200,
+        "shiji/chengzhaiji-011.ndjson": 200,
+        "shiji/chengzhaiji-012.ndjson": 200,
+        "shiji/chengzhaiji-013.ndjson": 200,
+        "shiji/chengzhaiji-014.ndjson": 200,
+        "shiji/chengzhaiji-015.ndjson": 200,
+        "shiji/chengzhaiji-016.ndjson": 200,
+        "shiji/chengzhaiji-017.ndjson": 200,
+        "shiji/chengzhaiji-018.ndjson": 200,
+        "shiji/chengzhaiji-019.ndjson": 200,
+        "shiji/chengzhaiji-020.ndjson": 200,
+        "shiji/chengzhaiji-021.ndjson": 200,
+        "shiji/ciqulidaizhujia-001.ndjson": 200,
+        "shiji/ciqulidaizhujia-002.ndjson": 200,
+        "shiji/ciqulidaizhujia-003.ndjson": 200,
+        "shiji/ciqulidaizhujia-004.ndjson": 41,
+        "shiji/dufushiquanji-001.ndjson": 198,
+        "shiji/dufushiquanji-002.ndjson": 198,
+        "shiji/dufushiquanji-003.ndjson": 122,
+        "shiji/gaoqishiji-001.ndjson": 200,
+        "shiji/gaoqishiji-002.ndjson": 200,
+        "shiji/gaoqishiji-003.ndjson": 200,
+        "shiji/gaoqishiji-004.ndjson": 200,
+        "shiji/gushiyuan-001.ndjson": 200,
+        "shiji/gushiyuan-002.ndjson": 200,
+        "shiji/guyaoyan-001.ndjson": 200,
+        "shiji/guyaoyan-002.ndjson": 200,
+        "shiji/guyaoyan-003.ndjson": 200,
+        "shiji/guyaoyan-004.ndjson": 200,
+        "shiji/guyaoyan-005.ndjson": 200,
+        "shiji/guyaoyan-006.ndjson": 200,
+        "shiji/guyaoyan-007.ndjson": 200,
+        "shiji/guyaoyan-008.ndjson": 200,
+        "shiji/guyaoyan-009.ndjson": 200,
+        "shiji/guyaoyan-010.ndjson": 200,
+        "shiji/guyaoyan-011.ndjson": 200,
+        "shiji/guyaoyan-012.ndjson": 200,
+        "shiji/guyaoyan-013.ndjson": 200,
+        "shiji/guyaoyan-014.ndjson": 200,
+        "shiji/guyaoyan-015.ndjson": 200,
+        "shiji/guyaoyan-016.ndjson": 13,
+        "shiji/hejingmingshiji-001.ndjson": 200,
+        "shiji/jianzhaiji-001.ndjson": 200,
+        "shiji/jianzhaiji-002.ndjson": 200,
+        "shiji/jianzhaiji-003.ndjson": 200,
+        "shiji/libaishiquanji-001.ndjson": 196,
+        "shiji/libaishiquanji-002.ndjson": 196,
+        "shiji/libaishiquanji-003.ndjson": 199,
+        "shiji/libaishiquanji-004.ndjson": 186,
+        "shiji/libaishiquanji-005.ndjson": 199,
+        "shiji/limengyangshiji-001.ndjson": 200,
+        "shiji/linchuanji-001.ndjson": 200,
+        "shiji/linchuanji-002.ndjson": 200,
+        "shiji/linchuanji-003.ndjson": 200,
+        "shiji/linchuanji-004.ndjson": 200,
+        "shiji/linchuanji-005.ndjson": 200,
+        "shiji/linchuanji-006.ndjson": 200,
+        "shiji/linchuanji-007.ndjson": 200,
+        "shiji/linchuanji-008.ndjson": 200,
+        "shiji/lipanlongshiji-001.ndjson": 200,
+        "shiji/litaibaiquanjisanshiliujuan-001.ndjson": 200,
+        "shiji/litaibaiquanjisanshiliujuan-002.ndjson": 200,
+        "shiji/litaibaiquanjisanshiliujuan-003.ndjson": 200,
+        "shiji/litaibaiquanjisanshiliujuan-004.ndjson": 191,
+        "shiji/liujishiji-001.ndjson": 200,
+        "shiji/liujishiji-002.ndjson": 200,
+        "shiji/liujishiji-003.ndjson": 200,
+        "shiji/liujishiji-004.ndjson": 200,
+        "shiji/liujishiji-005.ndjson": 200,
+        "shiji/liujishiji-006.ndjson": 200,
+        "shiji/liuyinshiciji-001.ndjson": 200,
+        "shiji/liuyinshiciji-002.ndjson": 200,
+        "shiji/liuyinshiciji-003.ndjson": 200,
+        "shiji/liuyinshiciji-004.ndjson": 200,
+        "shiji/liyishanshiji-001.ndjson": 200,
+        "shiji/liyishanshiji-002.ndjson": 200,
+        "shiji/liyishanshiji-003.ndjson": 116,
+        "shiji/luyoushiquanji-001.ndjson": 194,
+        "shiji/luyoushiquanji-002.ndjson": 197,
+        "shiji/luyoushiquanji-003.ndjson": 199,
+        "shiji/luyoushiquanji-004.ndjson": 194,
+        "shiji/luyoushiquanji-005.ndjson": 199,
+        "shiji/luyoushiquanji-006.ndjson": 199,
+        "shiji/luyoushiquanji-007.ndjson": 200,
+        "shiji/luyoushiquanji-008.ndjson": 193,
+        "shiji/luyoushiquanji-009.ndjson": 198,
+        "shiji/luyoushiquanji-010.ndjson": 198,
+        "shiji/luyoushiquanji-011.ndjson": 199,
+        "shiji/luyoushiquanji-012.ndjson": 197,
+        "shiji/luyoushiquanji-013.ndjson": 197,
+        "shiji/luyoushiquanji-014.ndjson": 197,
+        "shiji/luyoushiquanji-015.ndjson": 198,
+        "shiji/luyoushiquanji-016.ndjson": 195,
+        "shiji/luyoushiquanji-017.ndjson": 195,
+        "shiji/luyoushiquanji-018.ndjson": 192,
+        "shiji/luyoushiquanji-019.ndjson": 194,
+        "shiji/luyoushiquanji-020.ndjson": 200,
+        "shiji/luyoushiquanji-021.ndjson": 198,
+        "shiji/luyoushiquanji-022.ndjson": 197,
+        "shiji/luyoushiquanji-023.ndjson": 199,
+        "shiji/luyoushiquanji-024.ndjson": 198,
+        "shiji/luyoushiquanji-025.ndjson": 199,
+        "shiji/luyoushiquanji-026.ndjson": 196,
+        "shiji/luyoushiquanji-027.ndjson": 194,
+        "shiji/luyoushiquanji-028.ndjson": 199,
+        "shiji/luyoushiquanji-029.ndjson": 195,
+        "shiji/luyoushiquanji-030.ndjson": 192,
+        "shiji/luyoushiquanji-031.ndjson": 198,
+        "shiji/luyoushiquanji-032.ndjson": 196,
+        "shiji/luyoushiquanji-033.ndjson": 199,
+        "shiji/luyoushiquanji-034.ndjson": 197,
+        "shiji/luyoushiquanji-035.ndjson": 200,
+        "shiji/luyoushiquanji-036.ndjson": 199,
+        "shiji/luyoushiquanji-037.ndjson": 195,
+        "shiji/luyoushiquanji-038.ndjson": 197,
+        "shiji/luyoushiquanji-039.ndjson": 200,
+        "shiji/luyoushiquanji-040.ndjson": 198,
+        "shiji/luyoushiquanji-041.ndjson": 199,
+        "shiji/luyoushiquanji-042.ndjson": 200,
+        "shiji/luyoushiquanji-043.ndjson": 196,
+        "shiji/luyoushiquanji-044.ndjson": 199,
+        "shiji/luyoushiquanji-045.ndjson": 77,
+        "shiji/mengjiaoji-001.ndjson": 200,
+        "shiji/mengjiaoji-002.ndjson": 200,
+        "shiji/mengjiaoji-003.ndjson": 174,
+        "shiji/mingshibiecaiji-001.ndjson": 200,
+        "shiji/mingshibiecaiji-002.ndjson": 200,
+        "shiji/mingshibiecaiji-003.ndjson": 200,
+        "shiji/mingshibiecaiji-004.ndjson": 200,
+        "shiji/quanhanshi-001.ndjson": 200,
+        "shiji/quanhanshi-002.ndjson": 200,
+        "shiji/shangushiji-001.ndjson": 200,
+        "shiji/shangushiji-002.ndjson": 200,
+        "shiji/shangushiji-003.ndjson": 200,
+        "shiji/shangushiji-004.ndjson": 200,
+        "shiji/shangushiji-005.ndjson": 200,
+        "shiji/shangushiji-006.ndjson": 200,
+        "shiji/shangushiji-007.ndjson": 200,
+        "shiji/shangushiji-008.ndjson": 200,
+        "shiji/shangushiji-009.ndjson": 200,
+        "shiji/shangushiji-010.ndjson": 200,
+        "shiji/shibajiashichao-001.ndjson": 200,
+        "shiji/shibajiashichao-002.ndjson": 196,
+        "shiji/shibajiashichao-003.ndjson": 190,
+        "shiji/shibajiashichao-004.ndjson": 11,
+        "shiji/shihushiji-001.ndjson": 200,
+        "shiji/shihushiji-002.ndjson": 200,
+        "shiji/shihushiji-003.ndjson": 200,
+        "shiji/shihushiji-004.ndjson": 200,
+        "shiji/shihushiji-005.ndjson": 200,
+        "shiji/shihushiji-006.ndjson": 200,
+        "shiji/shihushiji-007.ndjson": 200,
+        "shiji/shihushiji-008.ndjson": 200,
+        "shiji/shihushiji-009.ndjson": 200,
+        "shiji/shilidaizhujia-001.ndjson": 200,
+        "shiji/shilidaizhujia-002.ndjson": 200,
+        "shiji/shilidaizhujia-003.ndjson": 200,
+        "shiji/shilidaizhujia-004.ndjson": 196,
+        "shiji/shilidaizhujia-005.ndjson": 195,
+        "shiji/shilidaizhujia-006.ndjson": 194,
+        "shiji/shilidaizhujia-007.ndjson": 200,
+        "shiji/shilidaizhujia-008.ndjson": 200,
+        "shiji/shilidaizhujia-009.ndjson": 199,
+        "shiji/shilidaizhujia-010.ndjson": 192,
+        "shiji/shilidaizhujia-011.ndjson": 196,
+        "shiji/shilidaizhujia-012.ndjson": 200,
+        "shiji/shilidaizhujia-013.ndjson": 73,
+        "shiji/sudongpoquanji-001.ndjson": 200,
+        "shiji/sudongpoquanji-002.ndjson": 200,
+        "shiji/sudongpoquanji-003.ndjson": 200,
+        "shiji/sudongpoquanji-004.ndjson": 200,
+        "shiji/sudongpoquanji-005.ndjson": 200,
+        "shiji/sudongpoquanji-006.ndjson": 200,
+        "shiji/sudongpoquanji-007.ndjson": 200,
+        "shiji/sudongpoquanji-008.ndjson": 200,
+        "shiji/sudongpoquanji-009.ndjson": 200,
+        "shiji/sudongpoquanji-010.ndjson": 200,
+        "shiji/sudongpoquanji-011.ndjson": 200,
+        "shiji/sudongpoquanji-012.ndjson": 200,
+        "shiji/sudongpoquanji-013.ndjson": 200,
+        "shiji/sudongpoquanji-014.ndjson": 200,
+        "shiji/sudongpoquanji-015.ndjson": 200,
+        "shiji/sudongpoquanji-016.ndjson": 200,
+        "shiji/sudongpoquanji-017.ndjson": 200,
+        "shiji/sudongpoquanji-018.ndjson": 200,
+        "shiji/sudongpoquanji-019.ndjson": 200,
+        "shiji/sudongpoquanji-020.ndjson": 200,
+        "shiji/sudongpoquanji-021.ndjson": 200,
+        "shiji/sudongpoquanji-022.ndjson": 200,
+        "shiji/sudongpoquanji-023.ndjson": 200,
+        "shiji/sudongpoquanji-024.ndjson": 16,
+        "shiji/tangyinshiji-001.ndjson": 200,
+        "shiji/wangmianshiwenji-001.ndjson": 200,
+        "shiji/wangmianshiwenji-002.ndjson": 200,
+        "shiji/wangmianshiwenji-003.ndjson": 200,
+        "shiji/wangyouchengjijianzhu-001.ndjson": 200,
+        "shiji/wangyouchengjijianzhu-002.ndjson": 198,
+        "shiji/wanyueci-001.ndjson": 200,
+        "shiji/wanyueci-002.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-001.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-002.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-003.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-004.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-005.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-006.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-007.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-008.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-009.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-010.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-011.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-012.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-013.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-014.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-015.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-016.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-017.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-018.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-019.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-020.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-021.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-022.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-023.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-024.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-025.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-026.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-027.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-028.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-029.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-030.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-031.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-032.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-033.ndjson": 200,
+        "shiji/xianqinhanweijinnanbeichaoshi-034.ndjson": 190,
+        "shiji/xiezhenshiji-001.ndjson": 200,
+        "shiji/xuweishiji-001.ndjson": 200,
+        "shiji/yangjishixuanji-001.ndjson": 200,
+        "shiji/yangshenshixuanji-001.ndjson": 200,
+        "shiji/yangshenshixuanji-002.ndjson": 200,
+        "shiji/yangshenshixuanji-003.ndjson": 200,
+        "shiji/yangshenshixuanji-004.ndjson": 200,
+        "shiji/yangshenshixuanji-005.ndjson": 200,
+        "shiji/yuanhaowenshiji-001.ndjson": 200,
+        "shiji/yuanhaowenshiji-002.ndjson": 200,
+        "shiji/yuanhaowenshiji-003.ndjson": 200,
+        "shiji/yuanhaowenshiji-004.ndjson": 200,
+        "shiji/yuanhaowenshiji-005.ndjson": 200,
+        "shiji/yuanhaowenshiji-006.ndjson": 200,
+        "shiji/yuanzongdaoshiji-001.ndjson": 200,
+        "shiji/yuefushiji-001.ndjson": 200,
+        "shiji/yuefushiji-002.ndjson": 200,
+        "shiji/yuefushiji-003.ndjson": 200,
+        "shiji/yuefushiji-004.ndjson": 200,
+        "shiji/yuefushiji-005.ndjson": 200,
+        "shiji/yuefushiji-006.ndjson": 200,
+        "shiji/yuefushiji-007.ndjson": 200,
+        "shiji/yuefushiji-008.ndjson": 200,
+        "shiji/yuefushiji-009.ndjson": 200,
+        "shiji/yuefushiji-010.ndjson": 200,
+        "shiji/yuefushiji-011.ndjson": 200,
+        "shiji/yuefushiji-012.ndjson": 200,
+        "shiji/yuefushiji-013.ndjson": 200,
+        "shiji/yuefushiji-014.ndjson": 200,
+        "shiji/yuefushiji-015.ndjson": 200,
+        "shiji/yuefushiji-016.ndjson": 200,
+        "shiji/yuefushiji-017.ndjson": 200,
+        "shiji/yuefushiji-018.ndjson": 200,
+        "shiji/yutaixinyong-001.ndjson": 200,
+        "shiji/yutaixinyong-002.ndjson": 200,
+        "shiji/yutaixinyong-003.ndjson": 200,
+        "shiji/zhangyushixuanji-001.ndjson": 200,
+        "shiji/zhangzhushiquanji-001.ndjson": 200,
+        "shiji/zhangzhushiquanji-002.ndjson": 200,
+        "shiji/_tail-01.ndjson": 12,
+        "shiji/_tail-02.ndjson": 72,
+        "shiji/_tail-03.ndjson": 116,
+        "shiji/_tail-04.ndjson": 200,
+        "shiji/_tail-05.ndjson": 107,
+        "shiji/_tail-06.ndjson": 101,
+        "shiji/_tail-07.ndjson": 66,
+        "shiji/_tail-08.ndjson": 15,
+        "shiji/_tail-09.ndjson": 200,
+        "shiji/_tail-10.ndjson": 200,
+        "shiji/_tail-11.ndjson": 168,
+        "shiji/_tail-12.ndjson": 97,
+        "shiji/_tail-13.ndjson": 178,
+        "shiji/_tail-14.ndjson": 159,
+        "shiji/_tail-15.ndjson": 12,
+        "shiji/_tail-16.ndjson": 200,
+        "shiji/_tail-17.ndjson": 200,
+        "shiji/_tail-18.ndjson": 200,
+        "shiji/_tail-19.ndjson": 200,
+        "shiji/_tail-20.ndjson": 200,
+        "shiji/_tail-21.ndjson": 200,
+        "shiji/_tail-22.ndjson": 200,
+        "shiji/_tail-23.ndjson": 53,
+        "shiji/_tail-24.ndjson": 185,
+        "shiji/_tail-25.ndjson": 200,
+        "shiji/_tail-26.ndjson": 200,
+        "shiji/_tail-27.ndjson": 200,
+        "shiji/_tail-28.ndjson": 129
+      }
+    },
+    {
+      "key": "yuanqu300",
+      "label": "元曲三百首",
+      "enabled": true,
+      "count": 274,
+      "shards": [
+        "yuanqu300/yuanqusanbaishou-001.ndjson",
+        "yuanqu300/_tail-01.ndjson"
+      ],
+      "collections": {
+        "元曲三百首": 274
+      },
+      "collectionShards": {
+        "元曲三百首": [
+          "yuanqu300/yuanqusanbaishou-001.ndjson"
+        ]
+      }
+    }
+  ]
+}

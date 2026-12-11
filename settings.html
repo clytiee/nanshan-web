@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="shim.js"></script>
+  <title>元素图文 · 南山 · 设置</title>
+  <link rel="stylesheet" href="shared/theme.css">
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>设置</h1>
+      <p class="sub">改动即时生效，弹窗重开即可看到效果。 · <a href="vocab.html">名物词表管理</a></p>
+    </header>
+
+    <section class="block">
+      <h2>诗库</h2>
+      <p class="hint">精选集默认启用，随机优先在其中选中。chinese-poetry 组是精选集的原始底本，留作对照，可整组关掉。名家各自成池、全量收录，可单独关掉。全唐诗、全宋词体积大、质量参差，开启后随机命中范围会明显变宽。</p>
+      <div class="pool-list" id="pool-list"></div>
+      <div class="row row-divider">
+        <label class="field">
+          <span>不重复天数</span>
+          <input id="excludeDays" type="number" min="0" max="365" step="1">
+        </label>
+        <span class="hint">最近这些天里出现过的诗不再随机到，0 表示不限制</span>
+      </div>
+      <div class="row">
+        <label class="field">
+          <span>精选集权重</span>
+          <input id="coreBoost" type="number" min="0" max="30" step="1">
+        </label>
+        <span class="hint">精选集才几百首，按篇数开方后再乘这个倍数，与其他池一起争随机；默认 6（约占一成），0 表示不额外偏向，调大更容易碰到名篇</span>
+      </div>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="hideLong"> 不显示超长诗文</label>
+        <span class="hint">正文超过 160 字的条目不再随机到（竖排时这类诗会横跨很多列）</span>
+      </div>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="skipMissing"> 跳过缺字作品</label>
+        <span class="hint">正文含缺字占位（□、\、私用区字符、替换符 U+FFFD）的条目不再随机到，这类条目多为源数据残缺</span>
+      </div>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="junkFilter"> 跳过白名单外字符过多的作品</label>
+        <label class="field">
+          <span>阈值</span>
+          <input id="junkLimit" type="number" min="0" max="99" step="1">
+        </label>
+        <span class="hint">白名单只有汉字与常用标点（，。、！？；：…—“”‘’「」『』·～）；空格、数字、书名号、各类括号、外文字母、图形符号等都算白名单外字符，合计超过这个数量就不随机到（默认 6，0 表示不限制）</span>
+      </div>
+      <div class="row">
+        <button class="btn" id="check-files">检查数据文件</button>
+        <span class="hint" id="check-files-status">抽查每本的首/中/末分片，发现整本缺失会在这里标出来</span>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>排版</h2>
+      <div class="row tight">
+        <label class="field">
+          <span>方向</span>
+          <select id="orient">
+            <option value="v">竖排（古籍）</option>
+            <option value="h">横排</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>水平对齐</span>
+          <select id="align">
+            <option value="right">靠右</option>
+            <option value="center">居中</option>
+            <option value="left">靠左</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>垂直对齐</span>
+          <select id="vAlign">
+            <option value="start">靠上</option>
+            <option value="center">居中</option>
+          </select>
+        </label>
+        <label class="field narrow">
+          <span>纸面高度</span>
+          <input id="paperHeight" type="number" min="40" max="95" step="1" placeholder="68">
+        </label>
+      </div>
+      <p class="hint">纸面高度按视口高的百分比算（展开页竖排）。宽度按 1.38 比例跟着高度推导。</p>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="showMeta"> 显示作者朝代</label>
+        <label class="check"><input type="checkbox" id="showNote"> 默认显示赏析</label>
+        <label class="check"><input type="checkbox" id="cleanBrackets"> 清理括号</label>
+      </div>
+      <p class="hint">勾选「清理括号」后，正文里全角（）、半角() 括号及其中的文字都会被去掉。</p>
+    </section>
+
+    <section class="block">
+      <h2>外观</h2>
+      <div class="row">
+        <label class="field">
+          <span>风格</span>
+          <select id="style">
+            <option value="paper">宣纸</option>
+            <option value="minimal">极简</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>纹理</span>
+          <select id="texture">
+            <option value="grain">颗粒</option>
+            <option value="fiber">纤维</option>
+            <option value="gold">洒金笺</option>
+            <option value="lianshi">连史纸</option>
+            <option value="jingpi">净皮</option>
+            <option value="pizhi">皮纸</option>
+            <option value="fagu">仿古</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>暗角</span>
+          <select id="vignette">
+            <option value="on">开</option>
+            <option value="off">关</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>明暗</span>
+          <select id="darkMode">
+            <option value="auto">跟随系统</option>
+            <option value="light">浅色</option>
+            <option value="dark">深色</option>
+          </select>
+        </label>
+      </div>
+      <div class="field">
+        <span>背景</span>
+        <div class="bg-list" id="bg-list"></div>
+      </div>
+      <div class="field">
+        <span>叠色</span>
+        <div class="bg-list" id="overlay-list"></div>
+      </div>
+      <div class="field">
+        <span>自定义背景图</span>
+        <div class="row bg-upload">
+          <input type="file" id="bg-file" accept="image/*">
+          <span class="hint" id="bg-file-status">未选择</span>
+          <button class="btn" id="bg-remove" hidden>移除</button>
+        </div>
+        <div class="bg-preview" id="bg-preview" hidden></div>
+        <span class="hint">本地图片，只会压缩后存到浏览器里，不会上传。设置后覆盖上面的纯色背景。</span>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>字体</h2>
+      <p class="hint">读取的是本机已安装字体，不会上传。首次扫描需在浏览器授权。</p>
+      <div class="row">
+        <label class="field grow">
+          <span>正文</span>
+          <div class="input-clear">
+            <input id="fontBody" list="font-options" placeholder="默认宋体">
+            <button type="button" class="clear-btn" data-clear="fontBody" title="清除">×</button>
+          </div>
+        </label>
+        <label class="field grow">
+          <span class="field-label">
+            <span>标题</span>
+            <span class="check"><input type="checkbox" id="fontTitleSame"> 同正文</span>
+          </span>
+          <div class="input-clear">
+            <input id="fontTitle" list="font-options" placeholder="默认楷体">
+            <button type="button" class="clear-btn" data-clear="fontTitle" title="清除">×</button>
+          </div>
+        </label>
+        <datalist id="font-options"></datalist>
+      </div>
+      <div class="row">
+        <label class="field">
+          <span>正文字号</span>
+          <input id="fontSizeBody" type="number" min="10" max="48" step="1" placeholder="自动">
+        </label>
+        <label class="field">
+          <span>标题字号</span>
+          <input id="fontSizeTitle" type="number" min="10" max="64" step="1" placeholder="自动">
+        </label>
+        <label class="field">
+          <span>行高</span>
+          <input id="lineHeight" type="number" min="1.2" max="3" step="0.1" placeholder="默认">
+        </label>
+        <span class="hint">字号留空为自动；行高留空按版式默认；字号设置仅对图标小弹窗有效</span>
+      </div>
+      <div class="row">
+        <button class="btn" id="scan-fonts">扫描本机字体</button>
+        <button class="btn" id="clear-font-cache" title="删掉本地缓存的字体列表，下次扫描重新读取本机字体">清空字体缓存</button>
+        <span class="hint" id="font-status"></span>
+      </div>
+      <div class="font-field">
+        <div class="font-field-head">
+          <span class="hint" id="font-target">应用到正文</span>
+          <span class="hint" id="font-sample"></span>
+        </div>
+        <div class="font-list" id="font-list" hidden></div>
+        <div class="font-hidden-bar" id="font-hidden-bar" hidden>
+          <span class="hint" id="font-hidden"></span>
+          <label class="check" title="默认只列中文字体，西文字体藏起来"><input type="checkbox" id="showEnFonts">显示英文字体</label>
+        </div>
+      </div>
+      <div class="preview" id="font-preview">
+        <div class="pv-title">春江花月夜</div>
+        <div class="pv-body">春江潮水连海平，海上明月共潮生。<br>滟滟随波千万里，何处春江无月明。</div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>特效</h2>
+      <div class="row">
+        <label class="field">
+          <span>换首动效</span>
+          <select id="enterEffect">
+            <option value="lines">逐句浮现</option>
+            <option value="scroll">卷轴展开</option>
+            <option value="off">关闭</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>飘落特效</span>
+          <select id="fallEffect">
+            <option value="none">无</option>
+            <option value="snow">雪花</option>
+            <option value="plum">梅花</option>
+            <option value="ginkgo">银杏叶</option>
+            <option value="maple">枫叶</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="snowPlum"> 红梅（整朵）</label>
+      </div>
+      <p class="hint">「换首动效」只在展开页换诗时播放，系统开启「减少动态效果」时不播放。<br>「飘落特效」只在展开页生效：雪花落在纸张上沿和视口底部堆成雪脊；梅花打旋飘落，落定后停留一会儿再被风卷走；银杏叶与枫叶同理，只是形状与配色不同，叶子翻飞得更明显。</p>
+    </section>
+
+    <section class="block">
+      <h2>操作</h2>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="shortcuts"> 展开页键盘快捷键</label>
+      </div>
+      <p class="hint">开启后：<kbd>↓</kbd> <kbd>→</kbd> <kbd>PageDown</kbd> 下一首，<kbd>↑</kbd> <kbd>←</kbd> <kbd>PageUp</kbd> 上一首；<kbd>Ctrl/Cmd</kbd>+<kbd>C</kbd> 复制全文（有选中文本时仍复制选区），<kbd>Ctrl/Cmd</kbd>+<kbd>P</kbd> 打印，<kbd>Ctrl/Cmd</kbd>+<kbd>S</kbd> 收藏，<kbd>Ctrl/Cmd</kbd>+<kbd>H</kbd> 历史。焦点在输入框或浮层里时不响应。</p>
+    </section>
+
+    <section class="block">
+      <h2>典故</h2>
+      <p class="hint">标注正文里的典故，点击可在右侧查看出处与释义。三个典故集可分别开关，同时开启时合并匹配，长词优先。</p>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="showAllusion"> 典故标注</label>
+        <span class="hint">总开关，关掉后正文不再标典故</span>
+      </div>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="allusionSet1"> 典故集一</label>
+        <label class="check"><input type="checkbox" id="allusionSet2"> 典故集二</label>
+        <label class="check"><input type="checkbox" id="allusionSet3"> 典故集三</label>
+        <span class="hint" id="allusion-count">集一 1,017 条 · 集二 9,744 条 · 集三 1,494 条</span>
+      </div>
+      <div class="row">
+        <label class="field">
+          <span>匹配度</span>
+          <select id="allusionMode">
+            <option value="high">高（关联锚点）</option>
+            <option value="low">低（只看词头）</option>
+          </select>
+        </label>
+        <span class="hint">高：词头之外还要求同一首诗里出现该典故的锚点（关联字词），命中更少但更准；低：词头或别名出现即算命中。集二、集三带锚点，集一不带。</span>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>找相似</h2>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="simEdit"> 相似编辑</label>
+      </div>
+      <p class="hint">开启后，展开页打开相似抽屉时可直接在正文上改名物：点蓝底的名物词，即从词表里删掉它（与「名物词表管理」页的删除同一份记录，导出并重跑索引后它就从词表消失），抽屉标题栏随之出现「撤销」，点一下把本次删掉的词整批还回去；圈住 2–5 个汉字，选区上方浮出「新增名物」按钮，点它把这段字收进词表（同样要重跑索引才参与打分）。撤销的记录只在本首有效，换诗或离开页面后就不再提供。</p>
+    </section>
+
+    <section class="block">
+      <h2>打印</h2>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="printViaShijian"> 优先用「时见」排版打印</label>
+      </div>
+      <p class="hint">开启后点打印会先把诗文交给「时见」扩展竖排或加板框，再在它的预览页打印；没装「时见」，或关闭本项时，直接用浏览器打印纸面内容（白底、无边框）。</p>
+      <label class="field stack">
+        <span>「时见」扩展 ID</span>
+        <input id="shijianExtId" type="text" spellcheck="false" autocomplete="off" placeholder="abcmjmfokohgnminmnpjndfkmngmkkol">
+      </label>
+      <p class="hint">填 Chrome 扩展管理页里「时见」的 ID（32 位小写字母）。不同机器以「加载未打包扩展」方式安装时 ID 可能不同；留空则用默认值。改完记得在「时见」的 manifest 里把本扩展的 ID 也写进 externally_connectable。</p>
+    </section>
+
+    <section class="block">
+      <h2>摘录</h2>
+      <p class="hint">点诗文页的摘录按钮，会把标题、朝代·作者与正文投递给「雅集」，由它排成一张可截图、可打印的摘录卡。</p>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="yajiEnabled"> 启用摘录到「雅集」</label>
+      </div>
+      <label class="field stack">
+        <span>「雅集」扩展 ID</span>
+        <input id="yajiExtId" type="text" spellcheck="false" autocomplete="off" placeholder="填「雅集」的 32 位扩展 ID">
+      </label>
+      <p class="hint">填 Chrome 扩展管理页里「雅集」的 ID（32 位小写字母）。「雅集」的 manifest 已把本扩展列入 externally_connectable，无需再改。</p>
+    </section>
+
+    <section class="block">
+      <h2>AI 释义</h2>
+      <p class="hint">开启后，诗文页顶栏出现「AI 释义」开关；开关打开时划词即向「白泽」取一份结构化释义，结果显示在纸面右侧的抽屉里，同时存进它的历史库（可在那边搜索、打印）。开关打开时，划词弹出的本地搜索 / 古诗文网 / 汉典按钮会整组让位。</p>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="aiGloss"> 启用 AI 释义</label>
+      </div>
+      <label class="field stack">
+        <span>「白泽」扩展 ID</span>
+        <input id="aiGlossExtId" type="text" spellcheck="false" autocomplete="off" placeholder="填「白泽」的 32 位扩展 ID">
+      </label>
+      <p class="hint">填 Chrome 扩展管理页里「白泽」的 ID（32 位小写字母）。改完记得在它的设置页「外部扩展接入」里把本扩展的 ID 加进允许列表，否则请求会被拒。</p>
+      <div class="row">
+        <label class="field narrow stack">
+          <span>单次释义字数上限</span>
+          <input id="aiGlossMaxChars" type="number" min="2" max="60" step="1">
+        </label>
+        <label class="field narrow stack">
+          <span>整首上下文字数阈值</span>
+          <input id="aiGlossFullText" type="number" min="20" max="400" step="10">
+        </label>
+      </div>
+      <p class="hint">送上下文时，正文汉字不超过阈值就发整首（含诗题、作者）；超过阈值只发选中行上下各一行，省 token 也更准。单字不释义，至少 2 个字。</p>
+    </section>
+
+    <section class="block">
+      <h2>截图</h2>
+      <div class="row">
+        <label class="check"><input type="checkbox" id="shotDownload"> 下载 PNG</label>
+        <label class="check"><input type="checkbox" id="shotClipboard"> 复制到剪贴板</label>
+        <label class="check"><input type="checkbox" id="shotBg"> 包括背景图</label>
+      </div>
+      <p class="hint">点浮层右上角的相机按钮时执行，可同时勾选。背景图含自定义背景图与内置渐变。</p>
+      <label class="field narrow stack">
+        <span>图片范围</span>
+        <select id="shotArea">
+          <option value="card">大图（整张卡片）</option>
+          <option value="paper">小图（只截纸面）</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="block">
+      <h2>历史</h2>
+      <div class="row">
+        <span class="hint" id="history-count">—</span>
+        <button class="btn danger" id="clear-history">清空历史</button>
+        <button class="btn" id="open-history">查看历史</button>
+        <button class="btn" id="seed-history">推送到其它设备</button>
+      </div>
+    </section>
+
+    <section class="block" id="sync-block">
+      <h2>同步</h2>
+      <div class="row">
+        <span class="hint" id="sync-status">检查中…</span>
+      </div>
+      <div class="row">
+        <input id="sync-key" type="text" spellcheck="false" autocomplete="off"
+               placeholder="同步码：32 位字符" style="flex:1;min-width:0">
+        <button class="btn" id="sync-gen">生成</button>
+        <button class="btn" id="sync-copy">复制</button>
+        <button class="btn" id="sync-apply">应用</button>
+      </div>
+      <p class="hint">同步码就是你的身份，没有账号也没有密码。网页版把它粘到另一台设备这一栏，设置、历史、收藏就保持一致；扩展里请用下面的「跨设备同步（WebDAV）」，历史也仍可用「推送到其它设备」走浏览器账号。丢了找不回，请自己留一份。</p>
+
+      <h3 class="sub-h">跨设备同步（WebDAV）</h3>
+      <div class="dav-sec">
+      <div class="row">
+        <input id="dav-url" type="text" spellcheck="false" autocomplete="off"
+               placeholder="WebDAV 地址" style="flex:1;min-width:0">
+        <input id="dav-path" type="text" spellcheck="false" autocomplete="off"
+               placeholder="远端目录（如 nanshan）" style="flex:1;min-width:0">
+      </div>
+      <div class="row">
+        <input id="dav-user" type="text" spellcheck="false" autocomplete="username"
+               placeholder="账号（坚果云填登录邮箱）" style="flex:1;min-width:0">
+        <input id="dav-pass" type="password" autocomplete="off"
+               placeholder="应用密码（不是登录密码）" style="flex:1;min-width:0">
+      </div>
+      <div class="row">
+        <button class="btn" id="dav-save">保存</button>
+        <button class="btn" id="dav-sync">立即同步</button>
+        <span class="hint" id="dav-status"></span>
+      </div>
+      <p class="hint">AI 释义、历史与收藏、名物词增删默认只存这台机器。填上坚果云等 WebDAV 的地址、账号与应用密码后，它们会同步到远端同一目录下的三个 JSON（gloss.json、history.json、sim-edits.json）；另一台设备填同一份配置即可共用，名物词的增删按每个词的时间戳取更晚的那条合并。密码只存本机，不进浏览器账号的云同步。</p>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" hidden></div>
+  </main>
+
+  <nav class="side-nav" id="side-nav" aria-label="设置分区导航"></nav>
+
+  <script type="module" src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,439 @@
+/* 顶部首数分布柱状图 */
+.v-chart { margin-bottom: 14px; }
+.v-chart-h {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--ink-faint);
+  margin-bottom: 8px;
+}
+.v-chart-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 132px;
+  padding: 0 2px;
+}
+.v-bar-col {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.v-bar-num {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--ink-soft);
+  margin-bottom: 3px;
+}
+.v-bar-stick {
+  display: block;
+  width: 100%;
+  min-height: 2px;
+  border-radius: 3px 3px 0 0;
+  background: color-mix(in srgb, var(--accent, #8c2b22) 55%, transparent);
+  transition: background 0.15s ease;
+}
+.v-bar-col:hover .v-bar-stick { background: color-mix(in srgb, var(--accent) 78%, transparent); }
+.v-bar-lab {
+  margin-top: 5px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+
+/* 名物词表管理页：只补设置页没有的表格与滚区，其余沿用 settings.css */
+.v-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.v-bar input[type="search"],
+.v-bar input[type="text"] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.v-count {
+  flex: 0 0 auto;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+.v-lab {
+  flex: 0 0 auto;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+.v-num {
+  flex: 0 0 96px;
+  width: 96px;
+}
+.v-num.short {
+  flex: 0 0 64px;
+  width: 64px;
+}
+.v-caret {
+  flex: 0 0 auto;
+  width: 18px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+}
+.v-caret:hover { color: var(--accent); }
+.v-caret-empty { display: inline-block; cursor: default; }
+.v-child { border-left: 2px solid color-mix(in srgb, var(--accent) 12%, transparent); }
+.v-kids {
+  flex: 0 0 auto;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  color: var(--ink-faint);
+}
+
+.v-btn {
+  flex: 0 0 auto;
+  padding: 7px 14px;
+  border: 1px solid var(--ui-border);
+  border-radius: 6px;
+  background: var(--ui-hover);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  cursor: pointer;
+}
+.v-btn:hover { border-color: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--accent); }
+.v-btn.ghost { background: transparent; }
+
+/* 列表：固定高滚动区，行高统一，靠累加渲染撑起 5 万条 */
+.v-list {
+  height: clamp(520px, calc(100vh - 260px), 1400px);
+  overflow-y: auto;
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  background: var(--ui-panel, transparent);
+}
+.v-group {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 4px 12px;
+  background: var(--ui-bg);
+  border-bottom: 1px solid var(--ui-border);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: var(--ink-faint);
+}
+.v-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  height: 34px;
+  border-bottom: 1px dashed var(--ui-border);
+  font-family: var(--font-title);
+  font-size: 15px;
+}
+.v-row:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.v-word { flex: 0 0 auto; }
+.v-df {
+  flex: 0 0 auto;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  color: var(--ink-faint);
+}
+.v-tag {
+  flex: 0 0 auto;
+  padding: 0 5px;
+  border-radius: 3px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--surface);
+  background: color-mix(in srgb, var(--accent) 70%, transparent);
+}
+.v-del {
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink-faint);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  cursor: pointer;
+}
+.v-del:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+
+/* 列表 / 标签切换 */
+.v-modes {
+  flex: 0 0 auto;
+  display: inline-flex;
+  border: 1px solid var(--ui-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.v-mode {
+  padding: 6px 12px;
+  border: 0;
+  background: none;
+  color: var(--ink-faint);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.v-mode[data-on="true"] {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+/* 标签模式：词条按字流式排布，满一行自动换行 */
+.v-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 10px 12px 16px;
+}
+.v-group-tag {
+  flex: 0 0 100%;
+  width: 100%;
+  margin: 10px 0 2px;
+  border-bottom: 0;
+  background: none;
+  position: static;
+}
+.v-group-tag:first-child { margin-top: 0; }
+.v-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border: 1px solid var(--ui-border);
+  border-radius: 5px;
+  background: var(--ui-hover);
+  font-family: var(--font-title);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.v-chip.is-new {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+/* 删除叉：浮在词尾文字上方，不占宽度，悬浮才显形 */
+.v-chip-x {
+  position: absolute;
+  right: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0 5px 5px 0;
+  background: color-mix(in srgb, var(--ui-bg) 72%, transparent);
+  color: var(--accent);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  line-height: 1;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.12s ease;
+}
+.v-chip:hover .v-chip-x { opacity: 1; }
+.v-chip:hover { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+
+/* 页面底部不留大片空白，列表撑到接近窗口底 */
+.wrap { padding-bottom: 16px; }
+.v-tags { padding-bottom: 8px; }
+
+/* 深色下让原生控件（搜索框、滚动条）跟着变暗 */
+html[data-mode="dark"] { color-scheme: dark; }
+html[data-mode="light"] { color-scheme: light; }
+#v-q,
+#v-min,
+#v-max,
+#v-len-min,
+#v-len-max,
+#v-add { color-scheme: inherit; color: var(--ink); background: var(--ui-panel, transparent); }
+#v-q::placeholder,
+#v-min::placeholder,
+#v-max::placeholder,
+#v-len-min::placeholder,
+#v-len-max::placeholder,
+#v-add::placeholder { color: var(--ink-faint); }
+.v-list { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--ink-faint) 60%, transparent) transparent; }
+
+/* 搜索框补上统一外观（settings.css 的规则没覆盖 type="search"） */
+.v-bar input[type="search"] {
+  appearance: none;
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--surface) 70%, var(--ui-bg));
+  border: 1px solid var(--ui-border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  outline: none;
+}
+.v-bar input[type="search"]:focus { border-color: var(--accent); }
+.v-bar input[type="search"]::-webkit-search-cancel-button { filter: grayscale(1); opacity: .6; }
+html[data-mode="dark"] .v-bar input[type="search"]::-webkit-search-cancel-button { filter: invert(1) grayscale(1); }
+
+@media (min-width: 1400px) {
+  .wrap { max-width: 1280px; }
+}
+.v-chip { font-size: 16px; }
+
+/* 标签字改用衬线（宋体一系） */
+.v-chip { font-family: var(--font-body); }
+
+/* 标签字体：西文 Serif 字体栈，汉字交给系统衬线回退 */
+.v-chip { font-family: Georgia, "Times New Roman", Times, serif; }
+
+/* 分段标题：字母后面排子组首字，一行放不下自动换行 */
+.v-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 10px;
+}
+.v-group-l {
+  flex: 0 0 auto;
+  min-width: 1.2em;
+}
+.v-group-ch {
+  flex: 0 0 auto;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 13px;
+  letter-spacing: 0;
+  color: var(--ink-faint);
+}
+
+/* 结果列表上方的字母索引 */
+.v-alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px 10px 8px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--ui-border);
+}
+.v-alpha-b {
+  min-width: 22px;
+  padding: 2px 5px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink-faint);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+.v-alpha-b:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+
+/* 首字子段标题 + 「其他」分隔 */
+.v-sub {
+  padding: 9px 12px 2px 24px;
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+.v-sub-tag {
+  flex: 0 0 100%;
+  width: 100%;
+  padding: 10px 2px 0;
+}
+.v-sub-alt {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--ui-border);
+}
+
+/* 字母行的首字可点，跳到对应子段 */
+.v-group-ch { cursor: pointer; }
+.v-group-ch:hover { color: var(--accent); }
+
+/* 首字索引再清楚点：颜色压深、字号加一档、给个小底片 */
+.v-group-ch {
+  font-size: 14px;
+  color: var(--ink-soft);
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--ui-hover);
+}
+.v-group-ch:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+
+.v-tagbar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 2px 0 6px;
+}
+.v-tagbar[hidden] { display: none; }
+.v-tagb {
+  border: 1px solid var(--line, #d8cdb8);
+  background: transparent;
+  color: var(--ink, #2a2620);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.v-tagb[data-on="true"] {
+  background: rgba(140, 43, 34, 0.14);
+  border-color: var(--accent, #8c2b22);
+}
+
+.v-tagv {
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid var(--line, #d8cdb8);
+  background: transparent;
+  color: var(--muted, #6b6152);
+  margin-left: 6px;
+}
+.v-tagv.is-empty { opacity: 0.45; border-style: dashed; }
+.v-tagv:hover { opacity: 1; border-color: var(--accent, #8c2b22); color: var(--ink, #2a2620); }
+.v-tagpick {
+  position: fixed;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 240px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid var(--surface-edge, #d8cdb8);
+  background: var(--surface, #f5ecd8);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+.v-tagpick-b {
+  font-size: 11.5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--line, #d8cdb8);
+  background: transparent;
+  color: var(--ink, #2a2620);
+  cursor: pointer;
+}
+.v-tagpick-b.on { background: rgba(140, 43, 34, 0.14); border-color: var(--accent, #8c2b22); }
+.v-tagpick-b:hover { border-color: var(--accent, #8c2b22); }

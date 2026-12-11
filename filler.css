@@ -1,0 +1,71 @@
+.f-block { padding-top: 6px; }
+
+.f-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.f-btn {
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+  padding: 5px 12px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--surface-edge);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.f-btn:hover { border-color: var(--accent); color: var(--accent); }
+.f-btn.ghost { background: transparent; }
+
+.f-meta {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.f-paper {
+  position: relative;
+  padding: 34px 26px 30px;
+  border: 1px solid var(--surface-edge);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--surface) 96%, transparent);
+  min-height: 320px;
+}
+
+.f-title {
+  margin: 0 0 18px;
+  text-align: center;
+  font-family: var(--font-serif, "Songti SC", "Noto Serif SC", serif);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+
+.f-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.f-stanza {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-serif, "Songti SC", "Noto Serif SC", serif);
+  font-size: 17px;
+  line-height: 2;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  word-break: break-all;
+}
+
+.f-line { white-space: nowrap; }
+
+@media (max-width: 560px) {
+  .f-paper { padding: 24px 14px; }
+  .f-stanza { font-size: 15.5px; }
+}
